@@ -1,0 +1,21 @@
+{
+  "id": "anhtu2222/wsp-kt2-block-local-dark-bus-k0",
+  "id_no": 149159043,
+  "title": "WSP KT2 Block Local Dark Bus K0",
+  "code_file": "wsp-kt2-block-local-dark-bus-k0.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "NvidiaTeslaT4"
+}

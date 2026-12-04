@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":8.368453106,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.368497584,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.368501961,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.36850468,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.978975338,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.979028001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.979031899,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.979034329,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":41.45684025,"data":"[05:23:05] Starting TSR-Dark-WSP Calibration Probe (ZERO test data!) on ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stderr","time":41.672789507,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.672829221,"data":"\n"}
+,{"stream_name":"stderr","time":41.672834785,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":60.659069339,"data":"[05:23:25] Inspected 18 Gated DeltaNet layers. L0={'n_heads': 16, 'A_log_min_med_max': [-6.594, -1.898, 0.258], 'dt_bias_min_med_max': [-13.062, -4.812, 8.375], 'rate_min_med_max': [0.0, 0.0014, 4.7535]} | L22={'n_heads': 16, 'A_log_min_med_max': [-1.688, -1.438, -0.422], 'dt_bias_min_med_max': [-6.062, -0.609, 7.406], 'rate_min_med_max': [0.0009, 0.0896, 2.7677]}\n"}
+,{"stream_name":"stderr","time":62.767605536,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":62.767657543,"data":"\n"}
+,{"stream_name":"stderr","time":62.767663891,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":63.823577067,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":63.82361754,"data":"\n"}
+,{"stream_name":"stderr","time":63.823621915,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":72.200037887,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":72.200109134,"data":"\n"}
+,{"stream_name":"stderr","time":72.200116406,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":72.201370133,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":72.20138244,"data":"\n"}
+,{"stream_name":"stderr","time":72.201386467,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":504.943512484,"data":"[05:30:49] Collected 192 cal_32 rollouts (39 pos, 153 neg)\n"}
+,{"stream_name":"stdout","time":593.623523012,"data":"[05:32:18]   [BASE] WikiVal PPL=18.73374\n"}
+,{"stream_name":"stdout","time":681.070261314,"data":"[05:33:45]   [dt_Uniform_All         d=0.30] WikiVal=18.7555 (+0.116%) | J_margin=+0.00043 | J_paired=-0.00037 (pos=-0.00373, neg=-0.00416)\n"}
+,{"stream_name":"stdout","time":768.521964457,"data":"[05:35:13]   [dt_FastSmooth_All      d=0.60] WikiVal=18.7963 (+0.334%) | J_margin=+0.00033 | J_paired=-0.00026 (pos=-0.00709, neg=-0.00743)\n"}
+,{"stream_name":"stdout","time":856.20014763,"data":"[05:36:40]   [dt_FastSmooth_All      d=1.00] WikiVal=18.8858 (+0.812%) | J_margin=+0.00086 | J_paired=-0.00082 (pos=-0.02007, neg=-0.02093)\n"}
+,{"stream_name":"stdout","time":943.652200301,"data":"[05:38:08]   [dt_FastTop75_All       d=0.50] WikiVal=18.8217 (+0.469%) | J_margin=+0.00059 | J_paired=-0.00014 (pos=-0.00943, neg=-0.01001)\n"}
+,{"stream_name":"stdout","time":1031.236406575,"data":"[05:39:35]   [dt_Uniform_Late12      d=0.55] WikiVal=18.7053 (-0.152%) | J_margin=-0.00034 | J_paired=-0.00065 (pos=-0.00543, neg=-0.00508)\n"}
+,{"stream_name":"stdout","time":1118.80869393,"data":"[05:41:03]   [dt_FastSmooth_Late12   d=0.90] WikiVal=18.7364 (+0.014%) | J_margin=-0.00024 | J_paired=-0.00056 (pos=-0.00684, neg=-0.00660)\n"}
+,{"stream_name":"stdout","time":1206.382135668,"data":"[05:42:30]   [Alog_Uniform_All       d=0.20] WikiVal=18.7302 (-0.019%) | J_margin=-0.00018 | J_paired=-0.00036 (pos=-0.00302, neg=-0.00284)\n"}
+,{"stream_name":"stdout","time":1293.989919451,"data":"[05:43:58]   [Alog_Uniform_All       d=0.35] WikiVal=18.7579 (+0.129%) | J_margin=-0.00012 | J_paired=-0.00058 (pos=-0.00878, neg=-0.00866)\n"}
+,{"stream_name":"stdout","time":1381.407313054,"data":"[05:45:25]   [Alog_FastSmooth_All    d=0.25] WikiVal=18.7065 (-0.145%) | J_margin=-0.00029 | J_paired=-0.00006 (pos=-0.00251, neg=-0.00222)\n"}
+,{"stream_name":"stdout","time":1468.91125118,"data":"[05:46:53]   [Alog_FastSmooth_All    d=0.45] WikiVal=18.7464 (+0.067%) | J_margin=-0.00045 | J_paired=-0.00041 (pos=-0.00772, neg=-0.00727)\n"}
+,{"stream_name":"stdout","time":1556.368993698,"data":"[05:48:20]   [Alog_FastSmooth_All    d=0.70] WikiVal=18.8799 (+0.780%) | J_margin=-0.00063 | J_paired=-0.00134 (pos=-0.01891, neg=-0.01828)\n"}
+,{"stream_name":"stdout","time":1643.87086406,"data":"[05:49:48]   [Alog_FastSmooth_All    d=1.00] WikiVal=19.1619 (+2.285%) | J_margin=-0.00048 | J_paired=-0.00114 (pos=-0.03891, neg=-0.03843)\n"}
+,{"stream_name":"stdout","time":1731.329357743,"data":"[05:51:15]   [Alog_FastTop50_All     d=0.50] WikiVal=18.8374 (+0.553%) | J_margin=+0.00004 | J_paired=-0.00018 (pos=-0.01457, neg=-0.01460)\n"}
+,{"stream_name":"stdout","time":1818.838343205,"data":"[05:52:43]   [Alog_FastTop50_All     d=0.85] WikiVal=19.2126 (+2.556%) | J_margin=-0.00012 | J_paired=-0.00064 (pos=-0.04269, neg=-0.04257)\n"}
+,{"stream_name":"stdout","time":1906.265836269,"data":"[05:54:10]   [Alog_FastTop75_All     d=0.35] WikiVal=18.7610 (+0.146%) | J_margin=+0.00031 | J_paired=+0.00003 (pos=-0.00774, neg=-0.00805)\n"}
+,{"stream_name":"stdout","time":1993.79809114,"data":"[05:55:38]   [Alog_FastTop75_All     d=0.60] WikiVal=18.9447 (+1.126%) | J_margin=+0.00069 | J_paired=+0.00009 (pos=-0.02329, neg=-0.02398)\n"}
+,{"stream_name":"stdout","time":2081.259824592,"data":"[05:57:05]   [Alog_FastSmooth_Late12 d=0.45] WikiVal=18.7042 (-0.158%) | J_margin=-0.00029 | J_paired=-0.00060 (pos=-0.00292, neg=-0.00263)\n"}
+,{"stream_name":"stdout","time":2168.746613272,"data":"[05:58:33]   [Alog_FastSmooth_Late12 d=0.75] WikiVal=18.7248 (-0.048%) | J_margin=-0.00056 | J_paired=-0.00093 (pos=-0.00811, neg=-0.00755)\n"}
+,{"stream_name":"stdout","time":2256.203660053,"data":"[06:00:00]   [Alog_FastSmooth_Late12 d=1.10] WikiVal=18.8152 (+0.435%) | J_margin=-0.00036 | J_paired=-0.00088 (pos=-0.01769, neg=-0.01733)\n"}
+,{"stream_name":"stdout","time":2343.583097433,"data":"[06:01:28]   [Alog_FastSmooth_Mid8   d=0.50] WikiVal=18.7838 (+0.267%) | J_margin=-0.00030 | J_paired=-0.00045 (pos=-0.00542, neg=-0.00512)\n"}
+,{"stream_name":"stdout","time":2431.000073867,"data":"[06:02:55]   [Alog_FastSmooth_Mid8   d=0.85] WikiVal=18.9112 (+0.947%) | J_margin=+0.00012 | J_paired=-0.00040 (pos=-0.01534, neg=-0.01546)\n"}
+,{"stream_name":"stdout","time":2518.480418326,"data":"[06:04:23]   [Alog_DepthRamp_Fast    d=0.60] WikiVal=18.7330 (-0.004%) | J_margin=-0.00067 | J_paired=-0.00094 (pos=-0.00483, neg=-0.00416)\n"}
+,{"stream_name":"stdout","time":2605.880692657,"data":"[06:05:50]   [Alog_DepthRamp_Fast    d=0.95] WikiVal=18.7722 (+0.205%) | J_margin=-0.00047 | J_paired=-0.00094 (pos=-0.01144, neg=-0.01097)\n"}
+,{"stream_name":"stdout","time":2605.881728129,"data":"[06:05:50] TSR CAL PROBE COMPLETE in 42.74m!\n"}
+,{"stream_name":"stderr","time":2611.903741075,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2611.90378715,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2612.062169494,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2612.062194322,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2612.884721367,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2612.991963543,"data":"[NbConvertApp] Writing 310048 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2615.576533274,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2616.227919423,"data":"[NbConvertApp] Writing 610147 bytes to __results__.html\n"}
+]

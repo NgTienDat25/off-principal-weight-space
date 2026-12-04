@@ -1,0 +1,88 @@
+{
+  "experiment": "KT-6_Zero_Gradient_DeltaQ_DarkSpace_WSP_vs_RLVR_and_FWSP",
+  "verdict": "PARTIAL_OR_KILL",
+  "elapsed_min": 101.57,
+  "results": [
+    {
+      "backbone": "Qwen2.5-1.5B",
+      "method": "Qwen2.5-1.5B_Unedited_Base",
+      "math500_acc": 0.42,
+      "gsm8k_acc": 0.66,
+      "avg_reasoning_acc": 0.54,
+      "wikitext2_ppl": 10.9786,
+      "elapsed_sec": 350.6
+    },
+    {
+      "backbone": "Qwen2.5-1.5B",
+      "method": "Qwen2.5-1.5B_Diff_in_Means_WSP",
+      "math500_acc": 0.43,
+      "gsm8k_acc": 0.65,
+      "avg_reasoning_acc": 0.54,
+      "wikitext2_ppl": 11.0352,
+      "elapsed_sec": 345.1
+    },
+    {
+      "backbone": "Qwen2.5-1.5B",
+      "method": "Qwen2.5-1.5B_FWSP_Protected_FisherGate",
+      "math500_acc": 0.41,
+      "gsm8k_acc": 0.66,
+      "avg_reasoning_acc": 0.535,
+      "wikitext2_ppl": 10.9798,
+      "elapsed_sec": 356.7
+    },
+    {
+      "backbone": "Qwen2.5-1.5B",
+      "method": "Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP",
+      "math500_acc": 0.43,
+      "gsm8k_acc": 0.65,
+      "avg_reasoning_acc": 0.54,
+      "wikitext2_ppl": 10.9789,
+      "elapsed_sec": 348.6
+    },
+    {
+      "backbone": "Qwen2.5-1.5B",
+      "method": "Qwen2.5-1.5B_Oracle_ORZ_RLVR",
+      "math500_acc": 0.62,
+      "gsm8k_acc": 0.7,
+      "avg_reasoning_acc": 0.66,
+      "wikitext2_ppl": 11.1429,
+      "elapsed_sec": 403.4
+    },
+    {
+      "backbone": "Qwen3.5-0.8B",
+      "method": "Qwen3.5-0.8B_Unedited_Base",
+      "math500_acc": 0.38,
+      "gsm8k_acc": 0.53,
+      "avg_reasoning_acc": 0.455,
+      "wikitext2_ppl": 20.2117,
+      "elapsed_sec": 681.5
+    },
+    {
+      "backbone": "Qwen3.5-0.8B",
+      "method": "Qwen3.5-0.8B_Diff_in_Means_WSP",
+      "math500_acc": 0.34,
+      "gsm8k_acc": 0.51,
+      "avg_reasoning_acc": 0.425,
+      "wikitext2_ppl": 20.214,
+      "elapsed_sec": 700.0
+    },
+    {
+      "backbone": "Qwen3.5-0.8B",
+      "method": "Qwen3.5-0.8B_FWSP_Protected_FisherGate",
+      "math500_acc": 0.4,
+      "gsm8k_acc": 0.57,
+      "avg_reasoning_acc": 0.485,
+      "wikitext2_ppl": 20.1743,
+      "elapsed_sec": 671.6
+    },
+    {
+      "backbone": "Qwen3.5-0.8B",
+      "method": "Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP",
+      "math500_acc": 0.36,
+      "gsm8k_acc": 0.52,
+      "avg_reasoning_acc": 0.44,
+      "wikitext2_ppl": 20.2026,
+      "elapsed_sec": 670.9
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[{"stream_name":"stderr","time":7.165254593,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.165299177,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.165305873,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.165311024,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.760943527,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.760983313,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.760987804,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.7609905569999995,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":34.489947629,"data":"[17:27:17] Starting KT-1 on 2 GPU(s): ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stdout","time":34.493269979,"data":"[17:27:17]   GPU 0: Tesla T4 (15.64 GB)\n"}
+,{"stream_name":"stdout","time":34.494110248,"data":"[17:27:17]   GPU 1: Tesla T4 (15.64 GB)\n"}
+,{"stream_name":"stdout","time":34.495024544,"data":"[17:27:17] Loading HuggingFaceH4/MATH-500 and Salesforce/wikitext...\n"}
+,{"stream_name":"stderr","time":34.633506654,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":34.633532587,"data":"\n"}
+,{"stream_name":"stderr","time":34.633537834,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":36.788476446,"data":"[17:27:20] Loaded 100 stratified MATH-500 problems \u0026 419354 chars of WikiText.\n"}
+,{"stream_name":"stdout","time":36.78963524,"data":"[17:27:20] Loading base model Qwen/Qwen2.5-1.5B onto cuda:0 for Residual PCA + Weight SVD...\n"}
+,{"stream_name":"stdout","time":165.726001573,"data":"[17:29:29] Computed 28 Residual PCAs + 196 exact SVDs in 85.1s.\n"}
+,{"stream_name":"stdout","time":166.062648871,"data":"[17:29:29] Auditing pair [ORZ-1.5B (RLVR)] (RLVR): Qwen/Qwen2.5-1.5B -\u003e Open-Reasoner-Zero/Open-Reasoner-Zero-1.5B\n"}
+,{"stream_name":"stdout","time":255.18855812,"data":"[17:30:58]   -\u003e [ORZ-1.5B (RLVR)] ||dW||_F=0.50 | Bot50=73.37% | OffPrin70=97.58% | SpecDrift=0.004% | ResDark50(out)=47.46%\n"}
+,{"stream_name":"stdout","time":255.189545676,"data":"[17:30:58] Auditing pair [SimpleRL-Zoo-1.5B (RLVR)] (RLVR): Qwen/Qwen2.5-1.5B -\u003e hkust-nlp/Qwen-2.5-1.5B-SimpleRL-Zoo\n"}
+,{"stream_name":"stdout","time":369.050620216,"data":"[17:32:52] Cleaned HF disk cache for hkust-nlp/Qwen-2.5-1.5B-SimpleRL-Zoo\n"}
+,{"stream_name":"stdout","time":369.051520976,"data":"[17:32:52]   -\u003e [SimpleRL-Zoo-1.5B (RLVR)] ||dW||_F=0.51 | Bot50=71.79% | OffPrin70=97.04% | SpecDrift=0.004% | ResDark50(out)=48.85%\n"}
+,{"stream_name":"stdout","time":369.198580396,"data":"[17:32:52] Auditing pair [Qwen2.5-1.5B-Instruct (SFT+DPO)] (SFT): Qwen/Qwen2.5-1.5B -\u003e Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":458.242253548,"data":"[17:34:21] Cleaned HF disk cache for Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":458.243171182,"data":"[17:34:21]   -\u003e [Qwen2.5-1.5B-Instruct (SFT+DPO)] ||dW||_F=12.74 | Bot50=73.86% | OffPrin70=96.82% | SpecDrift=0.112% | ResDark50(out)=49.42%\n"}
+,{"stream_name":"stdout","time":458.367612905,"data":"[17:34:21] Loading base model Qwen/Qwen2.5-Math-1.5B onto cuda:0 for Residual PCA + Weight SVD...\n"}
+,{"stream_name":"stdout","time":588.758476983,"data":"[17:36:32] Computed 28 Residual PCAs + 196 exact SVDs in 88.7s.\n"}
+,{"stream_name":"stdout","time":589.109395434,"data":"[17:36:32] Auditing pair [One-Shot-RLVR-1.5B (RLVR)] (RLVR): Qwen/Qwen2.5-Math-1.5B -\u003e ypwang61/One-Shot-RLVR-Qwen2.5-Math-1.5B-pi1\n"}
+,{"stream_name":"stdout","time":717.451267114,"data":"[17:38:40] Cleaned HF disk cache for ypwang61/One-Shot-RLVR-Qwen2.5-Math-1.5B-pi1\n"}
+,{"stream_name":"stdout","time":717.452420416,"data":"[17:38:40]   -\u003e [One-Shot-RLVR-1.5B (RLVR)] ||dW||_F=1.82 | Bot50=70.88% | OffPrin70=96.21% | SpecDrift=0.005% | ResDark50(out)=47.47%\n"}
+,{"stream_name":"stdout","time":717.540186485,"data":"[17:38:40] Auditing pair [DeepSeek-R1-Distill-1.5B (SFT-Distill)] (SFT): Qwen/Qwen2.5-Math-1.5B -\u003e deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B\n"}
+,{"stream_name":"stdout","time":808.382282085,"data":"[17:40:11]   -\u003e [DeepSeek-R1-Distill-1.5B (SFT-Distill)] ||dW||_F=259.53 | Bot50=57.21% | OffPrin70=78.48% | SpecDrift=13.437% | ResDark50(out)=52.99%\n"}
+,{"stream_name":"stdout","time":808.51910383,"data":"[17:40:11] Running Causal Evaluations on Base Qwen2.5-1.5B \u0026 ORZ-1.5B (Pure RLVR)...\n"}
+,{"stream_name":"stdout","time":949.667244986,"data":"[17:42:33]   [EVAL Base_Qwen2.5_1.5B_Intact] MATH-500: 41/100 (41.0%) | WikiText-2 PPL: 10.981 | 128.2s\n"}
+,{"stream_name":"stdout","time":1088.095850005,"data":"[17:44:51]   [EVAL Base_Qwen2.5_1.5B_AblateDarkRes20] MATH-500: 2/100 (2.0%) | WikiText-2 PPL: 18.000 | 135.0s\n"}
+,{"stream_name":"stdout","time":1088.275856905,"data":"[17:44:51] Cleaned HF disk cache for Qwen/Qwen2.5-1.5B\n"}
+,{"stream_name":"stdout","time":1335.841647691,"data":"[17:48:59]   [EVAL ORZ_RLVR_ZeroDW_BaseInternal] MATH-500: 44/100 (44.0%) | WikiText-2 PPL: 10.981 | 228.3s\n"}
+,{"stream_name":"stdout","time":1563.705779314,"data":"[17:52:47]   [EVAL ORZ_RLVR_Full] MATH-500: 62/100 (62.0%) | WikiText-2 PPL: 11.142 | 227.8s\n"}
+,{"stream_name":"stdout","time":1802.43371636,"data":"[17:56:45]   [EVAL ORZ_RLVR_SVD_Off50] MATH-500: 60/100 (60.0%) | WikiText-2 PPL: 11.069 | 228.3s\n"}
+,{"stream_name":"stdout","time":2040.918454661,"data":"[18:00:44]   [EVAL ORZ_RLVR_SVD_Top50] MATH-500: 61/100 (61.0%) | WikiText-2 PPL: 11.028 | 228.1s\n"}
+,{"stream_name":"stdout","time":2278.802453813,"data":"[18:04:42]   [EVAL ORZ_RLVR_ResPCA_Dark50] MATH-500: 62/100 (62.0%) | WikiText-2 PPL: 11.003 | 227.8s\n"}
+,{"stream_name":"stdout","time":2516.716135019,"data":"[18:08:40]   [EVAL ORZ_RLVR_ResPCA_Prin50] MATH-500: 61/100 (61.0%) | WikiText-2 PPL: 11.105 | 227.9s\n"}
+,{"stream_name":"stdout","time":2746.375691524,"data":"[18:12:29]   [EVAL ORZ_RLVR_AblateDarkRes20] MATH-500: 0/100 (0.0%) | WikiText-2 PPL: 485165195.410 | 226.3s\n"}
+,{"stream_name":"stdout","time":2746.45610583,"data":"[18:12:29] Cleaned HF disk cache for Open-Reasoner-Zero/Open-Reasoner-Zero-1.5B\n"}
+,{"stream_name":"stdout","time":2746.758748448,"data":"[18:12:29] Cleaned HF disk cache for Qwen/Qwen2.5-Math-1.5B\n"}
+,{"stream_name":"stdout","time":2746.759759238,"data":"[18:12:30] Running Causal Evaluations on DeepSeek-R1-Distill-Qwen-1.5B (SFT Distillation Control)...\n"}
+,{"stream_name":"stderr","time":2760.109150305,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (97877 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":2760.110134266,"data":"\n"}
+,{"stream_name":"stderr","time":2760.110147206,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (97877 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":3007.059857056,"data":"[18:16:50]   [EVAL R1Distill_SFT_ZeroDW_BaseInternal] MATH-500: 61/100 (61.0%) | WikiText-2 PPL: 62.787 | 248.8s\n"}
+,{"stream_name":"stdout","time":3256.4447113,"data":"[18:20:59]   [EVAL R1Distill_SFT_Full] MATH-500: 43/100 (43.0%) | WikiText-2 PPL: 48.136 | 249.3s\n"}
+,{"stream_name":"stdout","time":3512.666701406,"data":"[18:25:16]   [EVAL R1Distill_SFT_SVD_Off50] MATH-500: 66/100 (66.0%) | WikiText-2 PPL: 39.436 | 249.9s\n"}
+,{"stream_name":"stdout","time":3768.846126484,"data":"[18:29:32]   [EVAL R1Distill_SFT_SVD_Top50] MATH-500: 64/100 (64.0%) | WikiText-2 PPL: 57.314 | 249.8s\n"}
+,{"stream_name":"stdout","time":4024.424216733,"data":"[18:33:47]   [EVAL R1Distill_SFT_ResPCA_Dark50] MATH-500: 0/100 (0.0%) | WikiText-2 PPL: 3783486.380 | 249.6s\n"}
+,{"stream_name":"stdout","time":4280.182210967,"data":"[18:38:03]   [EVAL R1Distill_SFT_ResPCA_Prin50] MATH-500: 0/100 (0.0%) | WikiText-2 PPL: 539412.733 | 249.8s\n"}
+,{"stream_name":"stdout","time":4532.068316923,"data":"[18:42:15]   [EVAL R1Distill_SFT_AblateDarkRes20] MATH-500: 6/100 (6.0%) | WikiText-2 PPL: 53.750 | 249.3s\n"}
+,{"stream_name":"stdout","time":4532.511516427,"data":"[18:42:15] Cleaned HF disk cache for deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B\n"}
+,{"stream_name":"stdout","time":4532.515609656,"data":"[18:42:15] KT-1 COMPLETE | Verdict=PASS | Saved to /kaggle/working/kt1_results.json\n"}
+,{"stream_name":"stderr","time":4541.190776419,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4541.190815616,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4541.43971277,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4541.439741983,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4542.795104697,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4542.974227677,"data":"[NbConvertApp] Writing 904772 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4545.572686846,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4546.57931652,"data":"[NbConvertApp] Writing 1152954 bytes to __results__.html\n"}
+]

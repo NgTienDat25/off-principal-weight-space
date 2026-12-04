@@ -1,0 +1,64 @@
+[{"stream_name":"stderr","time":7.755658543,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.755714328,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.755719624,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.7557225370000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.348910021,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.348946823,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.348952069,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.348955642,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":38.624924551,"data":"[03:16:42] Starting KT-6 on ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stderr","time":38.834305259,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":38.834326151,"data":"\n"}
+,{"stream_name":"stderr","time":38.834329754,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":43.911675288,"data":"[03:16:47] === Suite 1: Qwen/Qwen2.5-1.5B (0-Grad Delta_q-Dark-WSP vs. FWSP vs. Pure RLVR ORZ-1.5B) ===\n"}
+,{"stream_name":"stdout","time":438.923887799,"data":"[03:23:22]   [Qwen2.5-1.5B_Unedited_Base] MATH-500=42.0% | GSM8K=66.0% | PPL=10.979 (369.7s)\n"}
+,{"stream_name":"stdout","time":832.785717198,"data":"[03:29:56]   [Resonance-Dark Cal-32 Base on Qwen/Qwen2.5-1.5B] cal_32=21.9% (7/32) | WikiVal PPL=12.336\n"}
+,{"stream_name":"stdout","time":904.052437578,"data":"[03:31:07]   [Resonance-Dark Cand (2-fold-OOF) late_dt=-0.00, q_sc=1.00, gam=0.45] cal_32=18.8% (6/32) | WikiVal=12.337 (+0.01%)\n"}
+,{"stream_name":"stdout","time":974.537454955,"data":"[03:32:17]   [Resonance-Dark Cand (2-fold-OOF) late_dt=-0.00, q_sc=1.00, gam=0.85] cal_32=28.1% (9/32) | WikiVal=12.337 (+0.01%)\n"}
+,{"stream_name":"stdout","time":1043.050073442,"data":"[03:33:26]   [Resonance-Dark Cand (100%-OOS) late_dt=-0.00, q_sc=1.06, gam=0.00] cal_32=25.0% (8/32) | WikiVal=12.395 (+0.48%)\n"}
+,{"stream_name":"stdout","time":1110.758877257,"data":"[03:34:33]   [Resonance-Dark Cand (100%-OOS) late_dt=-0.00, q_sc=1.12, gam=0.00] cal_32=28.1% (9/32) | WikiVal=12.471 (+1.09%)\n"}
+,{"stream_name":"stdout","time":1111.413098456,"data":"[03:34:34]   [Resonance-Dark Selected on Qwen/Qwen2.5-1.5B] best_cfg=(late_dt=-0.00, q_sc=1.00, gam=0.85) | cal_32: 7 -\u003e 9/32\n"}
+,{"stream_name":"stdout","time":1475.400963482,"data":"[03:40:38]   [Qwen2.5-1.5B_Diff_in_Means_WSP] MATH-500=43.0% | GSM8K=68.0% | PPL=10.967 (363.7s)\n"}
+,{"stream_name":"stdout","time":1833.917573115,"data":"[03:46:37]   [Qwen2.5-1.5B_FWSP_Protected_FisherGate] MATH-500=42.0% | GSM8K=66.0% | PPL=10.980 (358.5s)\n"}
+,{"stream_name":"stdout","time":2183.030426087,"data":"[03:52:26]   [Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=41.0% | GSM8K=62.0% | PPL=10.980 (349.1s)\n"}
+,{"stream_name":"stdout","time":2639.216483819,"data":"[04:00:02]   [Qwen2.5-1.5B_Oracle_ORZ_RLVR] MATH-500=62.0% | GSM8K=70.0% | PPL=11.143 (427.5s)\n"}
+,{"stream_name":"stdout","time":2639.53624582,"data":"[04:00:03] === Suite 2: Qwen/Qwen3.5-0.8B Hybrid (0-Grad Delta_q-Dark-WSP vs. FWSP) ===\n"}
+,{"stream_name":"stderr","time":2655.47525114,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2655.475404498,"data":"\n"}
+,{"stream_name":"stderr","time":2655.475416844,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2655.556099415,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2655.55613051,"data":"\n"}
+,{"stream_name":"stderr","time":2655.556136875,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2681.743529586,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2681.743596615,"data":"\n"}
+,{"stream_name":"stderr","time":2681.74360534,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2681.744534032,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2681.744562024,"data":"\n"}
+,{"stream_name":"stderr","time":2681.74456702,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":3371.230056022,"data":"[04:12:14]   [Qwen3.5-0.8B_Unedited_Base] MATH-500=38.0% | GSM8K=53.0% | PPL=20.212 (717.4s)\n"}
+,{"stream_name":"stdout","time":4032.846745902,"data":"[04:23:16]   [Resonance-Dark Cal-32 Base on Qwen/Qwen3.5-0.8B] cal_32=37.5% (12/32) | WikiVal PPL=20.166\n"}
+,{"stream_name":"stdout","time":4138.054165742,"data":"[04:25:01]   [Resonance-Dark Cand (100%-OOS) late_dt=-0.60, q_sc=1.00, gam=0.00] cal_32=40.6% (13/32) | WikiVal=20.126 (-0.20%)\n"}
+,{"stream_name":"stdout","time":4243.724367597,"data":"[04:26:46]   [Resonance-Dark Cand (100%-OOS) late_dt=-0.90, q_sc=1.00, gam=0.00] cal_32=43.8% (14/32) | WikiVal=20.169 (+0.01%)\n"}
+,{"stream_name":"stdout","time":4349.460917453,"data":"[04:28:32]   [Resonance-Dark Cand (100%-OOS) late_dt=-1.15, q_sc=1.00, gam=0.00] cal_32=34.4% (11/32) | WikiVal=20.229 (+0.31%)\n"}
+,{"stream_name":"stdout","time":4457.403622424,"data":"[04:30:20]   [Resonance-Dark Cand (2-fold-OOF) late_dt=-0.90, q_sc=1.00, gam=0.55] cal_32=43.8% (14/32) | WikiVal=20.175 (+0.04%)\n"}
+,{"stream_name":"stdout","time":4564.772465407,"data":"[04:32:08]   [Resonance-Dark Cand (2-fold-OOF) late_dt=-0.90, q_sc=1.00, gam=0.85] cal_32=40.6% (13/32) | WikiVal=20.179 (+0.07%)\n"}
+,{"stream_name":"stdout","time":4565.45108715,"data":"[04:32:08]   [Resonance-Dark Selected on Qwen/Qwen3.5-0.8B] best_cfg=(late_dt=-0.90, q_sc=1.00, gam=0.00) | cal_32: 12 -\u003e 14/32\n"}
+,{"stream_name":"stdout","time":5287.219022165,"data":"[04:44:10]   [Qwen3.5-0.8B_Diff_in_Means_WSP] MATH-500=30.0% | GSM8K=49.0% | PPL=20.219 (721.4s)\n"}
+,{"stream_name":"stderr","time":5803.647296585,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":5803.647345293,"data":"\n"}
+,{"stream_name":"stderr","time":5803.647353314,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":6003.221184676,"data":"[04:56:06]   [Qwen3.5-0.8B_FWSP_Protected_FisherGate] MATH-500=39.0% | GSM8K=55.0% | PPL=20.178 (716.0s)\n"}
+,{"stream_name":"stderr","time":6522.556564547,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":6522.556608813,"data":"\n"}
+,{"stream_name":"stderr","time":6522.556615926,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":6730.190335914,"data":"[05:08:13]   [Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=29.0% | GSM8K=54.0% | PPL=20.209 (727.0s)\n"}
+,{"stream_name":"stdout","time":6730.262796137,"data":"[05:08:13] KT-6 COMPLETE | Verdict=PARTIAL_OR_KILL | Saved to /kaggle/working/kt6_results.json\n"}
+,{"stream_name":"stderr","time":6738.844182195,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6738.844212166,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6739.130322317,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6739.130350937,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6741.017690071,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6741.16658454,"data":"[NbConvertApp] Writing 656545 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6743.786355783,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6744.862574219,"data":"[NbConvertApp] Writing 959427 bytes to __results__.html\n"}
+]

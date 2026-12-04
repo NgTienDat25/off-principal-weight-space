@@ -1,0 +1,69 @@
+[{"stream_name":"stderr","time":7.433345605,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.433394509,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.433401691,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.433405827,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.036742452,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.036789746,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.036795168,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.036799158,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":35.731001067,"data":"[21:48:05] Starting KT-6 on ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stderr","time":35.974982664,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":35.975008471,"data":"\n"}
+,{"stream_name":"stderr","time":35.975012719,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":43.300334373,"data":"[21:48:13] === Suite 1: Qwen/Qwen2.5-1.5B (0-Grad Delta_q-Dark-WSP vs. FWSP vs. Pure RLVR ORZ-1.5B) ===\n"}
+,{"stream_name":"stdout","time":424.861734038,"data":"[21:54:34]   [Qwen2.5-1.5B_Unedited_Base] MATH-500=42.0% | GSM8K=66.0% | PPL=10.979 (356.3s)\n"}
+,{"stream_name":"stdout","time":752.240685478,"data":"[22:00:02]   [Dual-Dark-WSP on Qwen/Qwen2.5-1.5B] train_20 wins=26 | total cal_32 wins=51\n"}
+,{"stream_name":"stdout","time":787.231814291,"data":"[22:00:37]   [Dual-Dark Internal Val-12 Base] greedy_acc=25.0% (3/12) | WikiVal PPL=12.336\n"}
+,{"stream_name":"stdout","time":829.422047205,"data":"[22:01:19]   [Dual-Dark Cand eta=0.0025, gam=0.00] val_12=25.0% (3/12) | WikiVal=12.338 (+0.02%)\n"}
+,{"stream_name":"stdout","time":864.059611708,"data":"[22:01:54]   [Dual-Dark Cand eta=0.0040, gam=0.00] val_12=25.0% (3/12) | WikiVal=12.342 (+0.06%)\n"}
+,{"stream_name":"stdout","time":898.494724058,"data":"[22:02:28]   [Dual-Dark Cand eta=0.0065, gam=0.00] val_12=50.0% (6/12) | WikiVal=12.352 (+0.13%)\n"}
+,{"stream_name":"stdout","time":933.173194836,"data":"[22:03:03]   [Dual-Dark Cand eta=0.0000, gam=0.90] val_12=16.7% (2/12) | WikiVal=12.335 (-0.01%)\n"}
+,{"stream_name":"stdout","time":967.966317169,"data":"[22:03:38]   [Dual-Dark Cand eta=0.0025, gam=0.90] val_12=25.0% (3/12) | WikiVal=12.339 (+0.03%)\n"}
+,{"stream_name":"stdout","time":1002.856660667,"data":"[22:04:13]   [Dual-Dark Cand eta=0.0040, gam=0.90] val_12=25.0% (3/12) | WikiVal=12.341 (+0.05%)\n"}
+,{"stream_name":"stdout","time":1003.223761824,"data":"[22:04:13]   [Dual-Dark Selected] best_eta=0.0065, best_gam=0.00 (val_12 hits: 3 -\u003e 6/12) -\u003e refitting on all 32 cal probs...\n"}
+,{"stream_name":"stdout","time":1355.061586608,"data":"[22:10:05]   [Qwen2.5-1.5B_Diff_in_Means_WSP] MATH-500=40.0% | GSM8K=69.0% | PPL=10.973 (339.9s)\n"}
+,{"stream_name":"stdout","time":1709.00303969,"data":"[22:15:59]   [Qwen2.5-1.5B_FWSP_Protected_FisherGate] MATH-500=41.0% | GSM8K=66.0% | PPL=10.981 (353.9s)\n"}
+,{"stream_name":"stderr","time":1921.576460697,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":1921.576509949,"data":"\n"}
+,{"stream_name":"stderr","time":1921.576516343,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":2173.974192849,"data":"[22:23:44]   [Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=19.0% | GSM8K=52.0% | PPL=10.984 (465.0s)\n"}
+,{"stream_name":"stdout","time":2620.582662066,"data":"[22:31:10]   [Qwen2.5-1.5B_Oracle_ORZ_RLVR] MATH-500=62.0% | GSM8K=70.0% | PPL=11.143 (425.5s)\n"}
+,{"stream_name":"stdout","time":2620.896499153,"data":"[22:31:11] === Suite 2: Qwen/Qwen3.5-0.8B Hybrid (0-Grad Delta_q-Dark-WSP vs. FWSP) ===\n"}
+,{"stream_name":"stderr","time":2636.985506511,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2636.985549153,"data":"\n"}
+,{"stream_name":"stderr","time":2636.985559421,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2637.029790513,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2637.029825147,"data":"\n"}
+,{"stream_name":"stderr","time":2637.029829444,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2661.680485884,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2661.68057141,"data":"\n"}
+,{"stream_name":"stderr","time":2661.6805798,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2661.681587918,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2661.681603487,"data":"\n"}
+,{"stream_name":"stderr","time":2661.681608438,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":3321.938164772,"data":"[22:42:52]   [Qwen3.5-0.8B_Unedited_Base] MATH-500=38.0% | GSM8K=53.0% | PPL=20.212 (686.0s)\n"}
+,{"stream_name":"stdout","time":3844.522421127,"data":"[22:51:34]   [Dual-Dark-WSP on Qwen/Qwen3.5-0.8B] train_20 wins=17 | total cal_32 wins=30\n"}
+,{"stream_name":"stdout","time":3911.323858479,"data":"[22:52:41]   [Dual-Dark Internal Val-12 Base] greedy_acc=25.0% (3/12) | WikiVal PPL=20.191\n"}
+,{"stream_name":"stdout","time":3989.002187461,"data":"[22:53:59]   [Dual-Dark Cand eta=0.0025, gam=0.00] val_12=25.0% (3/12) | WikiVal=20.213 (+0.11%)\n"}
+,{"stream_name":"stdout","time":4056.095417632,"data":"[22:55:06]   [Dual-Dark Cand eta=0.0040, gam=0.00] val_12=16.7% (2/12) | WikiVal=20.260 (+0.34%)\n"}
+,{"stream_name":"stdout","time":4123.185114528,"data":"[22:56:13]   [Dual-Dark Cand eta=0.0065, gam=0.00] val_12=33.3% (4/12) | WikiVal=20.277 (+0.43%)\n"}
+,{"stream_name":"stdout","time":4190.393722313,"data":"[22:57:20]   [Dual-Dark Cand eta=0.0000, gam=0.90] val_12=41.7% (5/12) | WikiVal=20.200 (+0.04%)\n"}
+,{"stream_name":"stdout","time":4257.55042848,"data":"[22:58:27]   [Dual-Dark Cand eta=0.0025, gam=0.90] val_12=41.7% (5/12) | WikiVal=20.234 (+0.21%)\n"}
+,{"stream_name":"stdout","time":4324.767203324,"data":"[22:59:34]   [Dual-Dark Cand eta=0.0040, gam=0.90] val_12=41.7% (5/12) | WikiVal=20.247 (+0.28%)\n"}
+,{"stream_name":"stdout","time":4325.09832966,"data":"[22:59:35]   [Dual-Dark Selected] best_eta=0.0000, best_gam=0.90 (val_12 hits: 3 -\u003e 5/12) -\u003e refitting on all 32 cal probs...\n"}
+,{"stream_name":"stdout","time":5024.091168395,"data":"[23:11:14]   [Qwen3.5-0.8B_Diff_in_Means_WSP] MATH-500=38.0% | GSM8K=49.0% | PPL=20.214 (695.0s)\n"}
+,{"stream_name":"stdout","time":5705.142129442,"data":"[23:22:35]   [Qwen3.5-0.8B_FWSP_Protected_FisherGate] MATH-500=34.0% | GSM8K=58.0% | PPL=20.178 (681.0s)\n"}
+,{"stream_name":"stderr","time":6197.562468675,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":6197.562507609,"data":"\n"}
+,{"stream_name":"stderr","time":6197.56251403,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":6405.218564009,"data":"[23:34:15]   [Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=33.0% | GSM8K=53.0% | PPL=20.182 (700.1s)\n"}
+,{"stream_name":"stdout","time":6405.276715112,"data":"[23:34:15] KT-6 COMPLETE | Verdict=PARTIAL_OR_KILL | Saved to /kaggle/working/kt6_results.json\n"}
+,{"stream_name":"stderr","time":6412.946642259,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6412.946679923,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6413.180799502,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6413.180823303,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6414.445926971,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6414.589732563,"data":"[NbConvertApp] Writing 663159 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6417.066399334,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6418.074494362,"data":"[NbConvertApp] Writing 995770 bytes to __results__.html\n"}
+]

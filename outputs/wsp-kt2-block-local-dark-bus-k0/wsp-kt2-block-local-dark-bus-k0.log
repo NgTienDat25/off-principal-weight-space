@@ -1,0 +1,83 @@
+[{"stream_name":"stderr","time":7.148935118,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.148982267,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.148987722,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.148991204,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.730539772,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.730570997,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.730576109,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.730580317,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":34.337530962,"data":"[19:12:15] Starting KT-2 on cuda:0 (GPU count=2)\n"}
+,{"stream_name":"stdout","time":34.337894927,"data":"[19:12:15] Loading WikiText-2 and cais/mmlu (200 stratified 4-choice items)...\n"}
+,{"stream_name":"stderr","time":34.805014874,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":34.805056184,"data":"\n"}
+,{"stream_name":"stderr","time":34.805060273,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":56.328889281,"data":"[19:12:37] Loaded WikiText (419354 chars) \u0026 200 MMLU questions.\n"}
+,{"stream_name":"stdout","time":56.330279229,"data":"[19:12:37] === Auditing Architecture [Qwen2.5-1.5B-Instruct]: Qwen/Qwen2.5-1.5B-Instruct ===\n"}
+,{"stream_name":"stdout","time":106.944008479,"data":"[19:13:28]   [Qwen2.5-1.5B-Instruct Intact] WikiText-2 PPL=11.332 | MMLU=53.0%\n"}
+,{"stream_name":"stdout","time":132.500135495,"data":"[19:13:53]   [Qwen2.5-1.5B-Instruct b_v Audit] {'has_v_bias': True, 'max_unprojected_bv_dark_leak': 0.964358, 'mean_unprojected_bv_dark_leak': 0.240265, 'max_projected_bv_dark_leak': 4.04e-07}\n"}
+,{"stream_name":"stdout","time":158.224564715,"data":"[19:14:19]   [Global k=8] PPL=11.493 (+1.42%) | MMLU=53.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":185.584465689,"data":"[19:14:46]   [Global k=16] PPL=11.585 (+2.24%) | MMLU=50.5% (-2.50 pp)\n"}
+,{"stream_name":"stdout","time":213.509030369,"data":"[19:15:14]   [Global k=32] PPL=11.901 (+5.02%) | MMLU=50.5% (-2.50 pp)\n"}
+,{"stream_name":"stdout","time":237.045782086,"data":"[19:15:38]   [Block8L_MidLate_14_21 k=8 m=64] PPL=11.365 (+0.30%) | MMLU=53.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":260.487508597,"data":"[19:16:01]   [Block8L_MidLate_14_21 k=16 m=64] PPL=11.390 (+0.51%) | MMLU=53.5% (+0.50 pp)\n"}
+,{"stream_name":"stdout","time":284.546775576,"data":"[19:16:25]   [Block8L_MidLate_14_21 k=16 m=128] PPL=11.397 (+0.58%) | MMLU=53.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":308.364282573,"data":"[19:16:49]   [Block8L_MidLate_14_21 k=32 m=64] PPL=11.488 (+1.38%) | MMLU=52.5% (-0.50 pp)\n"}
+,{"stream_name":"stdout","time":332.030870768,"data":"[19:17:13]   [Block8L_Late_18_25 k=8 m=64] PPL=11.363 (+0.27%) | MMLU=53.5% (+0.50 pp)\n"}
+,{"stream_name":"stdout","time":355.99905139,"data":"[19:17:37]   [Block8L_Late_18_25 k=16 m=64] PPL=11.411 (+0.70%) | MMLU=54.0% (+1.00 pp)\n"}
+,{"stream_name":"stdout","time":379.829804732,"data":"[19:18:01]   [Block8L_Late_18_25 k=16 m=128] PPL=11.414 (+0.72%) | MMLU=54.0% (+1.00 pp)\n"}
+,{"stream_name":"stdout","time":403.608281394,"data":"[19:18:24]   [Block8L_Late_18_25 k=32 m=64] PPL=11.515 (+1.62%) | MMLU=54.5% (+1.50 pp)\n"}
+,{"stream_name":"stdout","time":428.029483323,"data":"[19:18:49]   [Block12L_MidLate_12_23 k=8 m=64] PPL=11.389 (+0.51%) | MMLU=53.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":452.667148679,"data":"[19:19:13]   [Block12L_MidLate_12_23 k=16 m=64] PPL=11.426 (+0.83%) | MMLU=55.5% (+2.50 pp)\n"}
+,{"stream_name":"stdout","time":477.153335981,"data":"[19:19:38]   [Block12L_MidLate_12_23 k=16 m=128] PPL=11.433 (+0.89%) | MMLU=54.5% (+1.50 pp)\n"}
+,{"stream_name":"stdout","time":501.805692415,"data":"[19:20:03]   [Block12L_MidLate_12_23 k=32 m=64] PPL=11.612 (+2.47%) | MMLU=54.5% (+1.50 pp)\n"}
+,{"stream_name":"stdout","time":502.238790441,"data":"[19:20:03]   Running LIVE native-BF16 8-Layer Dyadic Mellin-SwiGLU test on Qwen2.5-1.5B-Instruct layers [14, 15, 16, 17, 18, 19, 20, 21]...\n"}
+,{"stream_name":"stdout","time":516.363083045,"data":"[19:20:17]   [LIVE BF16 MELLIN] {'n_layers_compiled': 8, 'neurons_per_layer': 46, 'c_med_block': 0.6422, 'pilot_p0': 1.86843, 'off_state_mean_kl_nats': 0.00094795, 'off_state_max_kl_nats': 0.0027767, 'on_state_8layer_median_rel_bf16_err': 0.04239, 'on_state_8layer_p95_rel_bf16_err': 0.1271, 'on_state_8layer_max_rel_bf16_err': 0.27308}\n"}
+,{"stream_name":"stdout","time":516.73734795,"data":"[19:20:17] Cleaned HF cache for Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":516.939464229,"data":"[19:20:18] === Auditing Architecture [Llama-3.2-1B-Instruct]: unsloth/Llama-3.2-1B-Instruct ===\n"}
+,{"stream_name":"stdout","time":556.799513819,"data":"[19:20:58]   [Llama-3.2-1B-Instruct Intact] WikiText-2 PPL=18.093 | MMLU=43.0%\n"}
+,{"stream_name":"stdout","time":580.059027696,"data":"[19:21:21]   [Llama-3.2-1B-Instruct b_v Audit] {'has_v_bias': False, 'max_unprojected_bv_dark_leak': 0.0, 'mean_unprojected_bv_dark_leak': 0.0, 'max_projected_bv_dark_leak': 0.0}\n"}
+,{"stream_name":"stdout","time":602.108550358,"data":"[19:21:43]   [Global k=8] PPL=18.451 (+1.98%) | MMLU=42.5% (-0.50 pp)\n"}
+,{"stream_name":"stdout","time":624.676131535,"data":"[19:22:05]   [Global k=16] PPL=18.588 (+2.73%) | MMLU=42.0% (-1.00 pp)\n"}
+,{"stream_name":"stdout","time":648.112836983,"data":"[19:22:29]   [Global k=32] PPL=19.198 (+6.10%) | MMLU=43.5% (+0.50 pp)\n"}
+,{"stream_name":"stdout","time":669.196590144,"data":"[19:22:50]   [Block8L_Mid_5_12 k=8 m=64] PPL=18.322 (+1.26%) | MMLU=41.0% (-2.00 pp)\n"}
+,{"stream_name":"stdout","time":689.410273779,"data":"[19:23:10]   [Block8L_Mid_5_12 k=16 m=64] PPL=18.645 (+3.05%) | MMLU=40.5% (-2.50 pp)\n"}
+,{"stream_name":"stdout","time":709.914521555,"data":"[19:23:31]   [Block8L_Mid_5_12 k=16 m=128] PPL=18.668 (+3.17%) | MMLU=42.0% (-1.00 pp)\n"}
+,{"stream_name":"stdout","time":730.933273689,"data":"[19:23:52]   [Block8L_Mid_5_12 k=32 m=64] PPL=19.271 (+6.51%) | MMLU=41.0% (-2.00 pp)\n"}
+,{"stream_name":"stdout","time":751.414781982,"data":"[19:24:12]   [Block8L_Late_7_14 k=8 m=64] PPL=18.223 (+0.72%) | MMLU=42.0% (-1.00 pp)\n"}
+,{"stream_name":"stdout","time":771.897646632,"data":"[19:24:33]   [Block8L_Late_7_14 k=16 m=64] PPL=18.387 (+1.63%) | MMLU=42.0% (-1.00 pp)\n"}
+,{"stream_name":"stdout","time":792.539603286,"data":"[19:24:53]   [Block8L_Late_7_14 k=16 m=128] PPL=18.443 (+1.93%) | MMLU=43.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":813.314916217,"data":"[19:25:14]   [Block8L_Late_7_14 k=32 m=64] PPL=18.812 (+3.97%) | MMLU=43.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":813.677191028,"data":"[19:25:14]   Running LIVE native-BF16 8-Layer Dyadic Mellin-SwiGLU test on Llama-3.2-1B-Instruct layers [7, 8, 9, 10, 11, 12, 13, 14]...\n"}
+,{"stream_name":"stdout","time":825.70127563,"data":"[19:25:26]   [LIVE BF16 MELLIN] {'n_layers_compiled': 8, 'neurons_per_layer': 46, 'c_med_block': 6.0214, 'pilot_p0': 0.19929, 'off_state_mean_kl_nats': 0.00054114, 'off_state_max_kl_nats': 0.00071967, 'on_state_8layer_median_rel_bf16_err': 0.04569, 'on_state_8layer_p95_rel_bf16_err': 0.127, 'on_state_8layer_max_rel_bf16_err': 0.57061}\n"}
+,{"stream_name":"stdout","time":826.05629011,"data":"[19:25:27] Cleaned HF cache for unsloth/Llama-3.2-1B-Instruct\n"}
+,{"stream_name":"stdout","time":826.201258664,"data":"[19:25:27] === Auditing Architecture [Qwen3.5-0.8B-Hybrid]: Qwen/Qwen3.5-0.8B ===\n"}
+,{"stream_name":"stderr","time":846.355488686,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":846.355532816,"data":"\n"}
+,{"stream_name":"stderr","time":846.355537173,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":848.781566588,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":848.781595927,"data":"\n"}
+,{"stream_name":"stderr","time":848.781601151,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":869.344941455,"data":"[19:26:10]   [Qwen3.5-0.8B-Hybrid Intact] WikiText-2 PPL=20.445 | MMLU=47.0%\n"}
+,{"stream_name":"stdout","time":886.006547478,"data":"[19:26:27]   [Qwen3.5-0.8B-Hybrid b_v Audit] {'has_v_bias': False, 'max_unprojected_bv_dark_leak': 0.0, 'mean_unprojected_bv_dark_leak': 0.0, 'max_projected_bv_dark_leak': 0.0}\n"}
+,{"stream_name":"stdout","time":909.349672729,"data":"[19:26:50]   [Global k=8] PPL=20.753 (+1.51%) | MMLU=46.0% (-1.00 pp)\n"}
+,{"stream_name":"stdout","time":932.861198948,"data":"[19:27:14]   [Global k=16] PPL=20.997 (+2.70%) | MMLU=46.5% (-0.50 pp)\n"}
+,{"stream_name":"stdout","time":956.975849757,"data":"[19:27:38]   [Global k=32] PPL=21.588 (+5.59%) | MMLU=46.5% (-0.50 pp)\n"}
+,{"stream_name":"stdout","time":980.35960475,"data":"[19:28:01]   [Block8L_Hybrid_12_19 k=8 m=64] PPL=20.496 (+0.25%) | MMLU=49.0% (+2.00 pp)\n"}
+,{"stream_name":"stdout","time":1003.316966205,"data":"[19:28:24]   [Block8L_Hybrid_12_19 k=16 m=64] PPL=20.518 (+0.36%) | MMLU=48.5% (+1.50 pp)\n"}
+,{"stream_name":"stdout","time":1026.337354404,"data":"[19:28:47]   [Block8L_Hybrid_12_19 k=16 m=128] PPL=20.592 (+0.72%) | MMLU=45.5% (-1.50 pp)\n"}
+,{"stream_name":"stdout","time":1049.457724804,"data":"[19:29:10]   [Block8L_Hybrid_12_19 k=32 m=64] PPL=20.639 (+0.95%) | MMLU=48.5% (+1.50 pp)\n"}
+,{"stream_name":"stdout","time":1072.563820497,"data":"[19:29:33]   [Block8L_Hybrid_14_21 k=8 m=64] PPL=20.552 (+0.53%) | MMLU=50.0% (+3.00 pp)\n"}
+,{"stream_name":"stdout","time":1095.716190446,"data":"[19:29:57]   [Block8L_Hybrid_14_21 k=16 m=64] PPL=20.607 (+0.79%) | MMLU=49.5% (+2.50 pp)\n"}
+,{"stream_name":"stdout","time":1118.930115606,"data":"[19:30:20]   [Block8L_Hybrid_14_21 k=16 m=128] PPL=20.698 (+1.24%) | MMLU=47.0% (+0.00 pp)\n"}
+,{"stream_name":"stdout","time":1142.154073284,"data":"[19:30:43]   [Block8L_Hybrid_14_21 k=32 m=64] PPL=20.693 (+1.21%) | MMLU=49.5% (+2.50 pp)\n"}
+,{"stream_name":"stdout","time":1142.845646305,"data":"[19:30:43] Cleaned HF cache for Qwen/Qwen3.5-0.8B\n"}
+,{"stream_name":"stdout","time":1142.978367944,"data":"[19:30:44] KT-2 COMPLETE | Verdict=PASS | StrictPass=15 | Saved to /kaggle/working/kt2_results.json\n"}
+,{"stream_name":"stderr","time":1149.060224724,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1149.060274422,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1149.197038936,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1149.197064932,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1149.941227706,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1150.095287533,"data":"[NbConvertApp] Writing 682947 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1152.723813753,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1153.430348101,"data":"[NbConvertApp] Writing 974104 bytes to __results__.html\n"}
+]

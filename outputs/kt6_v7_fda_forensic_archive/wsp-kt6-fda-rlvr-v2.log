@@ -1,0 +1,61 @@
+[{"stream_name":"stderr","time":6.966074131,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.966120537,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.966125147,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.966127962,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.569643324,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.569687787,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.569693088,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.56969688,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":33.057440673,"data":"[19:14:10] Starting KT-6 on ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stderr","time":33.270429672,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":33.270473901,"data":"\n"}
+,{"stream_name":"stderr","time":33.270480307,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":38.069084223,"data":"[19:14:15] === Suite 1: Qwen/Qwen2.5-1.5B (0-Grad Delta_q-Dark-WSP vs. FWSP vs. Pure RLVR ORZ-1.5B) ===\n"}
+,{"stream_name":"stdout","time":435.435556208,"data":"[19:20:52]   [Qwen2.5-1.5B_Unedited_Base] MATH-500=42.0% | GSM8K=66.0% | PPL=10.979 (372.1s)\n"}
+,{"stream_name":"stdout","time":826.988385585,"data":"[19:27:24]   [FDA-WSP on Qwen/Qwen2.5-1.5B] Mixed-outcome cal_32 problems (0 \u003c wins \u003c 8): 19/32\n"}
+,{"stream_name":"stdout","time":834.556213299,"data":"[19:27:31]   [FDA-WSP Internal Val (4 held-out cal_32 probs)] pos_NLL=0.2701, neg_NLL=0.2981, margin=+0.0280 | WikiVal PPL=12.584\n"}
+,{"stream_name":"stdout","time":865.386931978,"data":"[19:28:02]   [FDA-WSP R1 eta=0.005] pos_NLL=0.3018 (+0.0317) | neg_NLL=0.3204 (+0.0223) | margin=+0.0186 | WikiVal=-0.11% | score=-0.0363\n"}
+,{"stream_name":"stdout","time":871.484266977,"data":"[19:28:08]   [FDA-WSP R1 eta=0.012] pos_NLL=0.4392 (+0.1691) | neg_NLL=0.4205 (+0.1224) | margin=-0.0187 | WikiVal=-0.17% | score=-0.1924\n"}
+,{"stream_name":"stdout","time":877.607868199,"data":"[19:28:14]   [FDA-WSP R1 eta=0.025] pos_NLL=0.9036 (+0.6335) | neg_NLL=0.7708 (+0.4727) | margin=-0.1328 | WikiVal=+0.05% | score=-0.7139\n"}
+,{"stream_name":"stdout","time":883.727441853,"data":"[19:28:20]   [FDA-WSP R1 eta=0.050] pos_NLL=2.2353 (+1.9651) | neg_NLL=1.8478 (+1.5497) | margin=-0.3875 | WikiVal=+1.71% | score=-2.1729\n"}
+,{"stream_name":"stdout","time":889.86489853,"data":"[19:28:27]   [FDA-WSP R1 eta=0.090] pos_NLL=5.2002 (+4.9300) | neg_NLL=4.5027 (+4.2046) | margin=-0.6974 | WikiVal=+8.56% | score=-5.2927\n"}
+,{"stream_name":"stdout","time":890.680414031,"data":"[19:28:27]   [FDA-WSP Selected] best_cfg=(0.0, 1) | best_val_score=+0.0000 -\u003e refitting on all 19 mixed cal_32 probs...\n"}
+,{"stream_name":"stdout","time":1263.311112136,"data":"[19:34:40]   [Qwen2.5-1.5B_Diff_in_Means_WSP] MATH-500=40.0% | GSM8K=70.0% | PPL=10.965 (370.0s)\n"}
+,{"stream_name":"stdout","time":1631.977074838,"data":"[19:40:49]   [Qwen2.5-1.5B_FWSP_Protected_FisherGate] MATH-500=43.0% | GSM8K=66.0% | PPL=10.977 (368.7s)\n"}
+,{"stream_name":"stdout","time":2007.934184867,"data":"[19:47:05]   [Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=42.0% | GSM8K=66.0% | PPL=10.979 (376.0s)\n"}
+,{"stream_name":"stdout","time":2473.454676755,"data":"[19:54:50]   [Qwen2.5-1.5B_Oracle_ORZ_RLVR] MATH-500=62.0% | GSM8K=70.0% | PPL=11.143 (438.4s)\n"}
+,{"stream_name":"stdout","time":2473.812801249,"data":"[19:54:51] === Suite 2: Qwen/Qwen3.5-0.8B Hybrid (0-Grad Delta_q-Dark-WSP vs. FWSP) ===\n"}
+,{"stream_name":"stderr","time":2492.363646619,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2492.364511222,"data":"\n"}
+,{"stream_name":"stderr","time":2492.364529839,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2492.403291257,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2492.403325761,"data":"\n"}
+,{"stream_name":"stderr","time":2492.403332725,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2517.444029679,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2517.444068628,"data":"\n"}
+,{"stream_name":"stderr","time":2517.444075465,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2517.445843501,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2517.445862951,"data":"\n"}
+,{"stream_name":"stderr","time":2517.445869355,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":3210.497248491,"data":"[20:07:07]   [Qwen3.5-0.8B_Unedited_Base] MATH-500=38.0% | GSM8K=53.0% | PPL=20.212 (723.3s)\n"}
+,{"stream_name":"stdout","time":3840.468965252,"data":"[20:17:37]   [FDA-WSP on Qwen/Qwen3.5-0.8B] Mixed-outcome cal_32 problems (0 \u003c wins \u003c 8): 13/32\n"}
+,{"stream_name":"stdout","time":3853.819530119,"data":"[20:17:51]   [FDA-WSP Internal Val (3 held-out cal_32 probs)] pos_NLL=0.3386, neg_NLL=0.2492, margin=-0.0895 | WikiVal PPL=22.311\n"}
+,{"stream_name":"stdout","time":3907.801005798,"data":"[20:18:45]   [FDA-WSP R1 eta=0.005] pos_NLL=0.3531 (+0.0145) | neg_NLL=0.2611 (+0.0119) | margin=-0.0920 | WikiVal=-0.03% | score=-0.0158\n"}
+,{"stream_name":"stdout","time":3921.054208798,"data":"[20:18:58]   [FDA-WSP R1 eta=0.012] pos_NLL=0.4138 (+0.0752) | neg_NLL=0.3146 (+0.0654) | margin=-0.0992 | WikiVal=-0.15% | score=-0.0801\n"}
+,{"stream_name":"stdout","time":3934.336812775,"data":"[20:19:11]   [FDA-WSP R1 eta=0.025] pos_NLL=0.6404 (+0.3017) | neg_NLL=0.5251 (+0.2760) | margin=-0.1152 | WikiVal=-0.04% | score=-0.3146\n"}
+,{"stream_name":"stdout","time":3947.705562171,"data":"[20:19:24]   [FDA-WSP R1 eta=0.050] pos_NLL=1.4150 (+1.0764) | neg_NLL=1.2304 (+0.9813) | margin=-0.1846 | WikiVal=+0.33% | score=-1.1240\n"}
+,{"stream_name":"stdout","time":3961.07273465,"data":"[20:19:38]   [FDA-WSP R1 eta=0.090] pos_NLL=2.9492 (+2.6106) | neg_NLL=2.6439 (+2.3948) | margin=-0.3053 | WikiVal=+1.95% | score=-2.7185\n"}
+,{"stream_name":"stdout","time":3961.776760346,"data":"[20:19:39]   [FDA-WSP Selected] best_cfg=(0.0, 1) | best_val_score=+0.0000 -\u003e refitting on all 13 mixed cal_32 probs...\n"}
+,{"stream_name":"stdout","time":4681.945533425,"data":"[20:31:39]   [Qwen3.5-0.8B_Diff_in_Means_WSP] MATH-500=38.0% | GSM8K=49.0% | PPL=20.212 (718.2s)\n"}
+,{"stream_name":"stdout","time":5405.162398596,"data":"[20:43:42]   [Qwen3.5-0.8B_FWSP_Protected_FisherGate] MATH-500=34.0% | GSM8K=58.0% | PPL=20.194 (723.2s)\n"}
+,{"stream_name":"stdout","time":6117.182393345,"data":"[20:55:34]   [Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=35.0% | GSM8K=55.0% | PPL=20.187 (712.0s)\n"}
+,{"stream_name":"stdout","time":6117.336217289,"data":"[20:55:34] KT-6 COMPLETE | Verdict=PARTIAL_OR_KILL | Saved to /kaggle/working/kt6_results.json\n"}
+,{"stream_name":"stderr","time":6125.502167208,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6125.502201492,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6125.737843025,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6125.737872906,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6127.11178212,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6127.271339145,"data":"[NbConvertApp] Writing 667099 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6129.958693333,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6131.070096567,"data":"[NbConvertApp] Writing 1010402 bytes to __results__.html\n"}
+]

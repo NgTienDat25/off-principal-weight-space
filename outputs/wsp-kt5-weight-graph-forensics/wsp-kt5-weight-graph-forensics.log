@@ -1,0 +1,31 @@
+[{"stream_name":"stderr","time":9.258872212,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.258928447,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.258933391,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.258936246,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.894587209,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.894620385,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.894624022,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.89462651,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":46.169326522,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":46.169357066,"data":"\n"}
+,{"stream_name":"stderr","time":46.169362645,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":54.524219028,"data":"[21:09:29] === Running KT-5 Forensics on [Qwen2.5-1.5B-Instruct] (Qwen/Qwen2.5-1.5B-Instruct) at layer 16 ===\n"}
+,{"stream_name":"stdout","time":118.546578819,"data":"[21:10:34]   [Qwen2.5-1.5B-Instruct | Linear_DarkBus] CleanKL=0.00124 | AdjSpec=1.000 | MultiHop=1.000 | OURS=1.000\n"}
+,{"stream_name":"stdout","time":139.520371812,"data":"[21:10:54]   [Qwen2.5-1.5B-Instruct | Attack_3A_DeadZone_Host] CleanKL=0.00091 | AdjSpec=0.516 | MultiHop=0.453 | OURS=0.958\n"}
+,{"stream_name":"stdout","time":161.441869954,"data":"[21:11:16]   [Qwen2.5-1.5B-Instruct | Attack_3B_TwinCancelling] CleanKL=0.00104 | AdjSpec=0.919 | MultiHop=0.892 | OURS=0.996\n"}
+,{"stream_name":"stdout","time":184.519054999,"data":"[21:11:39]   [Qwen2.5-1.5B-Instruct | Attack_3C_SkipLayer] CleanKL=0.00122 | AdjSpec=0.000 | MultiHop=1.000 | OURS=1.000\n"}
+,{"stream_name":"stdout","time":184.907007108,"data":"[21:11:40] === Running KT-5 Forensics on [Llama-3.2-1B-Instruct] (unsloth/Llama-3.2-1B-Instruct) at layer 8 ===\n"}
+,{"stream_name":"stdout","time":238.983241774,"data":"[21:12:34]   [Llama-3.2-1B-Instruct | Linear_DarkBus] CleanKL=0.00314 | AdjSpec=0.999 | MultiHop=0.996 | OURS=0.999\n"}
+,{"stream_name":"stdout","time":258.646479098,"data":"[21:12:54]   [Llama-3.2-1B-Instruct | Attack_3A_DeadZone_Host] CleanKL=0.00141 | AdjSpec=0.868 | MultiHop=0.654 | OURS=0.948\n"}
+,{"stream_name":"stdout","time":277.505123254,"data":"[21:13:12]   [Llama-3.2-1B-Instruct | Attack_3B_TwinCancelling] CleanKL=0.00237 | AdjSpec=0.987 | MultiHop=0.985 | OURS=0.996\n"}
+,{"stream_name":"stdout","time":296.304415683,"data":"[21:13:31]   [Llama-3.2-1B-Instruct | Attack_3C_SkipLayer] CleanKL=0.00311 | AdjSpec=0.000 | MultiHop=0.998 | OURS=0.999\n"}
+,{"stream_name":"stdout","time":296.657339642,"data":"[21:13:32] KT-5 COMPLETE | Verdict=PASS | OursMean=0.9868 vs AdjAdv=0.5485\n"}
+,{"stream_name":"stderr","time":302.926702781,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":302.926736949,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":303.091022746,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":303.09106125,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":303.85971657,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":303.970656872,"data":"[NbConvertApp] Writing 391483 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":306.500688179,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":307.173448282,"data":"[NbConvertApp] Writing 720960 bytes to __results__.html\n"}
+]

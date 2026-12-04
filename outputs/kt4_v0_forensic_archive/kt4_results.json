@@ -1,0 +1,60 @@
+{
+  "experiment": "KT-4_K0_Pure_BF16_Exact_5Bit_ALU_Compilation",
+  "verdict": "KILL",
+  "elapsed_min": 10.94,
+  "strict_k0_verified": true,
+  "n_parameters_exact": 1543714304,
+  "compile_metadata": {
+    "compiled_layers": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "k_dark_wires": 28,
+    "c_med": 0.3394,
+    "p0": 122.7364,
+    "read_in_cal_10bit_sign_acc": 0.9952,
+    "max_slots_used_in_any_layer": 320,
+    "mlp_width": 8960,
+    "max_mlp_width_fraction": 0.0357
+  },
+  "base_tier1_canonical": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.0,
+    "symbol32_top1_acc": 0.0369,
+    "pass_at_32_est": 0.0156
+  },
+  "compiled_tier1_canonical": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.9844,
+    "symbol32_top1_acc": 0.9844,
+    "pass_at_32_est": -1.0
+  },
+  "base_tier2_paraphrase": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.0,
+    "symbol32_top1_acc": 0.0327,
+    "pass_at_32_est": 0.0625
+  },
+  "compiled_tier2_paraphrase": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.4986,
+    "symbol32_top1_acc": 0.5114,
+    "pass_at_32_est": -1.0
+  },
+  "host_preservation": {
+    "base_wikitext2_ppl": 11.3977,
+    "compiled_wikitext2_ppl": 16.3081,
+    "delta_ppl_pct": 43.082,
+    "base_mmlu_acc": 0.53,
+    "compiled_mmlu_acc": 0.545,
+    "delta_mmlu_pp": 1.5,
+    "off_trigger_clean_kl_nats": 0.385282
+  }
+}

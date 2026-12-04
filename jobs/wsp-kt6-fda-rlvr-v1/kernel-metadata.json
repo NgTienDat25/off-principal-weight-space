@@ -1,0 +1,21 @@
+{
+  "id": "anhtu2222/wsp-kt6-fda-rlvr-v1",
+  "title": "WSP KT6 FDA RLVR V1",
+  "code_file": "wsp-kt6-fda-rlvr-v1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "docker_image_pinning_type": "latest",
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

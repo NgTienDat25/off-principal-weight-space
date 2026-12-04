@@ -1,0 +1,10 @@
+backbone,method,math500_acc,gsm8k_acc,avg_reasoning_acc,wikitext2_ppl,elapsed_sec
+Qwen2.5-1.5B,Qwen2.5-1.5B_Unedited_Base,0.42,0.66,0.54,10.9786,348.2
+Qwen2.5-1.5B,Qwen2.5-1.5B_Diff_in_Means_WSP,0.44,0.64,0.54,11.0259,336.7
+Qwen2.5-1.5B,Qwen2.5-1.5B_FWSP_Protected_FisherGate,0.41,0.67,0.54,10.9808,352.4
+Qwen2.5-1.5B,Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP,0.39,0.61,0.5,10.9809,339.6
+Qwen2.5-1.5B,Qwen2.5-1.5B_Oracle_ORZ_RLVR,0.62,0.7,0.66,11.1429,409.6
+Qwen3.5-0.8B,Qwen3.5-0.8B_Unedited_Base,0.38,0.53,0.455,20.2117,679.9
+Qwen3.5-0.8B,Qwen3.5-0.8B_Diff_in_Means_WSP,0.36,0.49,0.425,20.2166,700.4
+Qwen3.5-0.8B,Qwen3.5-0.8B_FWSP_Protected_FisherGate,0.36,0.55,0.455,20.1796,680.0
+Qwen3.5-0.8B,Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP,0.39,0.51,0.45,20.2198,672.4

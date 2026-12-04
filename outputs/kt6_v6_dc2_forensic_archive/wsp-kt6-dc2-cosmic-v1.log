@@ -1,0 +1,63 @@
+[{"stream_name":"stderr","time":6.635935842,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.635979749,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.635984102,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.635986738,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.215286069,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.215318729,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.215323805,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.215327617,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":33.340261615,"data":"[16:55:16] Starting KT-6 on ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stderr","time":33.453104223,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":33.453139188,"data":"\n"}
+,{"stream_name":"stderr","time":33.453142838,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":37.798474626,"data":"[16:55:21] === Suite 1: Qwen/Qwen2.5-1.5B (0-Grad Delta_q-Dark-WSP vs. FWSP vs. Pure RLVR ORZ-1.5B) ===\n"}
+,{"stream_name":"stdout","time":417.364728884,"data":"[17:01:40]   [Qwen2.5-1.5B_Unedited_Base] MATH-500=42.0% | GSM8K=66.0% | PPL=10.979 (355.7s)\n"}
+,{"stream_name":"stdout","time":890.788566546,"data":"[17:09:34]   [DC2-WSP on Qwen/Qwen2.5-1.5B] Self-verified solved cal_32 problems: 20/32\n"}
+,{"stream_name":"stdout","time":897.811235279,"data":"[17:09:41]   [DC2-WSP Internal Val (4 held-out cal_32)] 0-shot NLL=0.2783 -\u003e 4-shot Self-ICL Oracle NLL=0.2947 | WikiVal PPL=12.584\n"}
+,{"stream_name":"stdout","time":928.838043019,"data":"[17:10:12]   [DC2-WSP Candidate gamma=0.30] 0-shot Val NLL=0.2757 (dNLL=-0.0026) | WikiVal PPL=12.579 (-0.04%)\n"}
+,{"stream_name":"stdout","time":954.244997153,"data":"[17:10:37]   [DC2-WSP Candidate gamma=0.65] 0-shot Val NLL=0.2774 (dNLL=-0.0009) | WikiVal PPL=12.579 (-0.04%)\n"}
+,{"stream_name":"stdout","time":977.546582773,"data":"[17:11:00]   [DC2-WSP Candidate gamma=1.00] 0-shot Val NLL=0.2785 (dNLL=+0.0003) | WikiVal PPL=12.580 (-0.03%)\n"}
+,{"stream_name":"stdout","time":977.624040456,"data":"[17:11:01]   [DC2-WSP Selected] best_gamma=0.30 | Val NLL: 0.2783 -\u003e 0.2757 (Oracle 4-shot=0.2947)\n"}
+,{"stream_name":"stdout","time":1328.063814958,"data":"[17:16:51]   [Qwen2.5-1.5B_Diff_in_Means_WSP] MATH-500=44.0% | GSM8K=64.0% | PPL=11.002 (350.1s)\n"}
+,{"stream_name":"stderr","time":1537.669477967,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":1537.669536183,"data":"\n"}
+,{"stream_name":"stderr","time":1537.669542994,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":1676.68055378,"data":"[17:22:40]   [Qwen2.5-1.5B_FWSP_Protected_FisherGate] MATH-500=38.0% | GSM8K=67.0% | PPL=10.979 (348.6s)\n"}
+,{"stream_name":"stdout","time":2062.54863451,"data":"[17:29:06]   [Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=38.0% | GSM8K=62.0% | PPL=10.980 (385.9s)\n"}
+,{"stream_name":"stdout","time":2496.10271481,"data":"[17:36:19]   [Qwen2.5-1.5B_Oracle_ORZ_RLVR] MATH-500=62.0% | GSM8K=70.0% | PPL=11.143 (411.7s)\n"}
+,{"stream_name":"stdout","time":2496.50460718,"data":"[17:36:20] === Suite 2: Qwen/Qwen3.5-0.8B Hybrid (0-Grad Delta_q-Dark-WSP vs. FWSP) ===\n"}
+,{"stream_name":"stderr","time":2511.904595597,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2511.904640096,"data":"\n"}
+,{"stream_name":"stderr","time":2511.90464421,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2511.94028916,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2511.940323632,"data":"\n"}
+,{"stream_name":"stderr","time":2511.940327364,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2537.143478182,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2537.143565311,"data":"\n"}
+,{"stream_name":"stderr","time":2537.143572457,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2537.144528232,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2537.144549814,"data":"\n"}
+,{"stream_name":"stderr","time":2537.144556619,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":3192.979948165,"data":"[17:47:56]   [Qwen3.5-0.8B_Unedited_Base] MATH-500=38.0% | GSM8K=53.0% | PPL=20.212 (682.9s)\n"}
+,{"stream_name":"stdout","time":4284.519183529,"data":"[18:06:08]   [DC2-WSP on Qwen/Qwen3.5-0.8B] Self-verified solved cal_32 problems: 16/32\n"}
+,{"stream_name":"stdout","time":4296.843150557,"data":"[18:06:20]   [DC2-WSP Internal Val (3 held-out cal_32)] 0-shot NLL=0.1851 -\u003e 4-shot Self-ICL Oracle NLL=0.2053 | WikiVal PPL=22.311\n"}
+,{"stream_name":"stdout","time":4359.484722345,"data":"[18:07:23]   [DC2-WSP Candidate gamma=0.30] 0-shot Val NLL=0.1921 (dNLL=+0.0070) | WikiVal PPL=22.297 (-0.06%)\n"}
+,{"stream_name":"stdout","time":4408.209433933,"data":"[18:08:11]   [DC2-WSP Candidate gamma=0.65] 0-shot Val NLL=0.1959 (dNLL=+0.0108) | WikiVal PPL=22.298 (-0.06%)\n"}
+,{"stream_name":"stdout","time":4457.053986658,"data":"[18:09:00]   [DC2-WSP Candidate gamma=1.00] 0-shot Val NLL=0.1969 (dNLL=+0.0119) | WikiVal PPL=22.285 (-0.12%)\n"}
+,{"stream_name":"stdout","time":4457.420181665,"data":"[18:09:01]   [DC2-WSP Selected] best_gamma=0.00 | Val NLL: 0.1851 -\u003e 0.1851 (Oracle 4-shot=0.2053)\n"}
+,{"stream_name":"stdout","time":5159.538270967,"data":"[18:20:43]   [Qwen3.5-0.8B_Diff_in_Means_WSP] MATH-500=36.0% | GSM8K=49.0% | PPL=20.213 (701.6s)\n"}
+,{"stream_name":"stderr","time":5648.087587105,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":5648.087650789,"data":"\n"}
+,{"stream_name":"stderr","time":5648.087657785,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":5837.010857825,"data":"[18:32:00]   [Qwen3.5-0.8B_FWSP_Protected_FisherGate] MATH-500=36.0% | GSM8K=57.0% | PPL=20.186 (677.5s)\n"}
+,{"stream_name":"stdout","time":6514.782125852,"data":"[18:43:18]   [Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=35.0% | GSM8K=55.0% | PPL=20.187 (677.8s)\n"}
+,{"stream_name":"stdout","time":6514.917929728,"data":"[18:43:18] KT-6 COMPLETE | Verdict=PARTIAL_OR_KILL | Saved to /kaggle/working/kt6_results.json\n"}
+,{"stream_name":"stderr","time":6523.045961192,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6523.045993127,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6523.263023094,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6523.263052914,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6524.492276171,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6524.651603891,"data":"[NbConvertApp] Writing 659503 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6527.220115809,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6528.179329728,"data":"[NbConvertApp] Writing 976514 bytes to __results__.html\n"}
+]

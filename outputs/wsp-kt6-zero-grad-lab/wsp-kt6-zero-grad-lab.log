@@ -1,0 +1,57 @@
+[{"stream_name":"stderr","time":9.740664544,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.740734617,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.740744156,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.740748364,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.366119126,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.366147164000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.366152726,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.366157271,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":47.028103167,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":47.028136644,"data":"\n"}
+,{"stream_name":"stderr","time":47.028140728,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":58.476732063,"data":"[21:01:23] ================ LAB: Qwen/Qwen2.5-1.5B ================\n"}
+,{"stream_name":"stdout","time":418.124181738,"data":"[21:07:23]   Rollouts collected: train wins=28/120, val pos=13, val neg=16\n"}
+,{"stream_name":"stdout","time":453.807397188,"data":"[21:07:59]   [M0_Base] {'val_greedy_acc': 0.25, 'val_hits': 3, 'val_n': 12, 'val_pos_nll': 0.2315, 'val_neg_nll': 0.2331, 'val_margin': 0.0017, 'wiki_val_ppl': 12.3356}\n"}
+,{"stream_name":"stdout","time":502.752493828,"data":"[21:08:48]   [M1_FDA_RFT_Late8 eta=0.0005] {'val_greedy_acc': 0.1667, 'val_hits': 2, 'val_n': 12, 'val_pos_nll': 0.2323, 'val_neg_nll': 0.2324, 'val_margin': 0.0002, 'wiki_val_ppl': 12.3365}\n"}
+,{"stream_name":"stdout","time":540.146557287,"data":"[21:09:25]   [M1_FDA_RFT_Late8 eta=0.0015] {'val_greedy_acc': 0.25, 'val_hits': 3, 'val_n': 12, 'val_pos_nll': 0.2387, 'val_neg_nll': 0.2345, 'val_margin': -0.0042, 'wiki_val_ppl': 12.3394}\n"}
+,{"stream_name":"stdout","time":577.101865587,"data":"[21:10:02]   [M1_FDA_RFT_Late8 eta=0.0040] {'val_greedy_acc': 0.4167, 'val_hits': 5, 'val_n': 12, 'val_pos_nll': 0.2758, 'val_neg_nll': 0.2578, 'val_margin': -0.018, 'wiki_val_ppl': 12.3527}\n"}
+,{"stream_name":"stdout","time":614.469876854,"data":"[21:10:39]   [M2_FDA_RFT_Last4 eta=0.0005] {'val_greedy_acc': 0.0833, 'val_hits': 1, 'val_n': 12, 'val_pos_nll': 0.2321, 'val_neg_nll': 0.2325, 'val_margin': 0.0004, 'wiki_val_ppl': 12.3383}\n"}
+,{"stream_name":"stdout","time":651.467164542,"data":"[21:11:16]   [M2_FDA_RFT_Last4 eta=0.0015] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.2362, 'val_neg_nll': 0.2334, 'val_margin': -0.0028, 'wiki_val_ppl': 12.3402}\n"}
+,{"stream_name":"stdout","time":687.980599088,"data":"[21:11:53]   [M2_FDA_RFT_Last4 eta=0.0040] {'val_greedy_acc': 0.5, 'val_hits': 6, 'val_n': 12, 'val_pos_nll': 0.2626, 'val_neg_nll': 0.2491, 'val_margin': -0.0135, 'wiki_val_ppl': 12.3475}\n"}
+,{"stream_name":"stdout","time":741.333966702,"data":"[21:12:46]   [M3_KT3_Committor_Dark gam=0.60] {'val_greedy_acc': 0.1667, 'val_hits': 2, 'val_n': 12, 'val_pos_nll': 0.2318, 'val_neg_nll': 0.2337, 'val_margin': 0.0018, 'wiki_val_ppl': 12.3364}\n"}
+,{"stream_name":"stdout","time":779.029584499,"data":"[21:13:24]   [M3_KT3_Committor_Dark gam=0.90] {'val_greedy_acc': 0.1667, 'val_hits': 2, 'val_n': 12, 'val_pos_nll': 0.2321, 'val_neg_nll': 0.234, 'val_margin': 0.0019, 'wiki_val_ppl': 12.3355}\n"}
+,{"stream_name":"stdout","time":877.162791539,"data":"[21:15:02]   [M5_FDA_ZO_Dark (36 SPSA steps, 0 backprop!)] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.2791, 'val_neg_nll': 0.2706, 'val_margin': -0.0085, 'wiki_val_ppl': 12.3654, 'tr_obj_before': 0.2414, 'tr_obj_after': 0.2654}\n"}
+,{"stream_name":"stdout","time":877.822230222,"data":"[21:15:03] ================ LAB: Qwen/Qwen3.5-0.8B ================\n"}
+,{"stream_name":"stderr","time":899.502797741,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":899.502862627,"data":"\n"}
+,{"stream_name":"stderr","time":899.502869839,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":899.573015805,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":899.573077863,"data":"\n"}
+,{"stream_name":"stderr","time":899.57308515,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":901.428530325,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":901.428573723,"data":"\n"}
+,{"stream_name":"stderr","time":901.428578224,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":901.429566213,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":901.429581735,"data":"\n"}
+,{"stream_name":"stderr","time":901.429586328,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":1535.071084913,"data":"[21:26:00]   Rollouts collected: train wins=18/120, val pos=10, val neg=16\n"}
+,{"stream_name":"stdout","time":1609.097569252,"data":"[21:27:14]   [M0_Base] {'val_greedy_acc': 0.25, 'val_hits': 3, 'val_n': 12, 'val_pos_nll': 0.3167, 'val_neg_nll': 0.2496, 'val_margin': -0.0672, 'wiki_val_ppl': 20.1911}\n"}
+,{"stream_name":"stdout","time":1698.464229704,"data":"[21:28:43]   [M1_FDA_RFT_Late8 eta=0.0005] {'val_greedy_acc': 0.25, 'val_hits': 3, 'val_n': 12, 'val_pos_nll': 0.3166, 'val_neg_nll': 0.2491, 'val_margin': -0.0675, 'wiki_val_ppl': 20.2029}\n"}
+,{"stream_name":"stdout","time":1773.508416735,"data":"[21:29:58]   [M1_FDA_RFT_Late8 eta=0.0015] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.3171, 'val_neg_nll': 0.2495, 'val_margin': -0.0676, 'wiki_val_ppl': 20.2103}\n"}
+,{"stream_name":"stdout","time":1848.448556585,"data":"[21:31:13]   [M1_FDA_RFT_Late8 eta=0.0040] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.3272, 'val_neg_nll': 0.2561, 'val_margin': -0.0711, 'wiki_val_ppl': 20.2203}\n"}
+,{"stream_name":"stdout","time":1923.474139565,"data":"[21:32:28]   [M2_FDA_RFT_Last4 eta=0.0005] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.3165, 'val_neg_nll': 0.2491, 'val_margin': -0.0674, 'wiki_val_ppl': 20.1976}\n"}
+,{"stream_name":"stdout","time":1998.465099137,"data":"[21:33:43]   [M2_FDA_RFT_Last4 eta=0.0015] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.3168, 'val_neg_nll': 0.2488, 'val_margin': -0.0679, 'wiki_val_ppl': 20.2035}\n"}
+,{"stream_name":"stdout","time":2073.483227631,"data":"[21:34:58]   [M2_FDA_RFT_Last4 eta=0.0040] {'val_greedy_acc': 0.25, 'val_hits': 3, 'val_n': 12, 'val_pos_nll': 0.3232, 'val_neg_nll': 0.2528, 'val_margin': -0.0704, 'wiki_val_ppl': 20.2151}\n"}
+,{"stream_name":"stdout","time":2198.571873819,"data":"[21:37:03]   [M3_KT3_Committor_Dark gam=0.60] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.3174, 'val_neg_nll': 0.2496, 'val_margin': -0.0678, 'wiki_val_ppl': 20.197}\n"}
+,{"stream_name":"stdout","time":2273.498361245,"data":"[21:38:18]   [M3_KT3_Committor_Dark gam=0.90] {'val_greedy_acc': 0.5, 'val_hits': 6, 'val_n': 12, 'val_pos_nll': 0.3174, 'val_neg_nll': 0.2499, 'val_margin': -0.0676, 'wiki_val_ppl': 20.2056}\n"}
+,{"stream_name":"stdout","time":2586.829485351,"data":"[21:43:32]   [M5_FDA_ZO_Dark (36 SPSA steps, 0 backprop!)] {'val_greedy_acc': 0.3333, 'val_hits': 4, 'val_n': 12, 'val_pos_nll': 0.3442, 'val_neg_nll': 0.2701, 'val_margin': -0.0741, 'wiki_val_ppl': 20.0762, 'tr_obj_before': 0.2857, 'tr_obj_after': 0.2824}\n"}
+,{"stream_name":"stdout","time":2587.340508772,"data":"[21:43:32] KT-6 LAB COMPLETE in 42.35m! Saved to /kaggle/working/kt6_lab_results.json\n"}
+,{"stream_name":"stderr","time":2593.241716831,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2593.241750999,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2593.409092914,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2593.409116531,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2594.2220132,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2594.337922047,"data":"[NbConvertApp] Writing 429130 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2596.839503588,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2597.550881578,"data":"[NbConvertApp] Writing 777428 bytes to __results__.html\n"}
+]

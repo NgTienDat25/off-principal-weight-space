@@ -1,0 +1,45 @@
+[{"stream_name":"stderr","time":8.117969407,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.118016122,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.118023133,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.118030741,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.731209648,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.731246823,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.73125026,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.731252736,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":40.087918916,"data":"[00:00:05] Starting KT-6 on ['cuda:0', 'cuda:1']\n"}
+,{"stream_name":"stderr","time":40.364283357,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":40.364311343,"data":"\n"}
+,{"stream_name":"stderr","time":40.364316205,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":48.328701864,"data":"[00:00:13] === Suite 1: Qwen/Qwen2.5-1.5B (0-Grad Delta_q-Dark-WSP vs. FWSP vs. Pure RLVR ORZ-1.5B) ===\n"}
+,{"stream_name":"stdout","time":426.074632213,"data":"[00:06:31]   [Qwen2.5-1.5B_Unedited_Base] MATH-500=42.0% | GSM8K=66.0% | PPL=10.979 (352.0s)\n"}
+,{"stream_name":"stdout","time":1080.957719788,"data":"[00:17:26]   [Qwen2.5-1.5B_Diff_in_Means_WSP] MATH-500=37.0% | GSM8K=62.0% | PPL=11.073 (346.3s)\n"}
+,{"stream_name":"stdout","time":1425.823753027,"data":"[00:23:10]   [Qwen2.5-1.5B_FWSP_Protected_FisherGate] MATH-500=41.0% | GSM8K=67.0% | PPL=10.981 (344.9s)\n"}
+,{"stream_name":"stdout","time":1788.598036132,"data":"[00:29:13]   [Qwen2.5-1.5B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=41.0% | GSM8K=65.0% | PPL=10.981 (362.8s)\n"}
+,{"stream_name":"stdout","time":2224.244444697,"data":"[00:36:29]   [Qwen2.5-1.5B_Oracle_ORZ_RLVR] MATH-500=62.0% | GSM8K=70.0% | PPL=11.143 (405.6s)\n"}
+,{"stream_name":"stdout","time":2224.587205189,"data":"[00:36:29] === Suite 2: Qwen/Qwen3.5-0.8B Hybrid (0-Grad Delta_q-Dark-WSP vs. FWSP) ===\n"}
+,{"stream_name":"stderr","time":2240.57465275,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2240.577964463,"data":"\n"}
+,{"stream_name":"stderr","time":2240.577978775,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2240.640274408,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2240.640297434,"data":"\n"}
+,{"stream_name":"stderr","time":2240.640308467,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2264.193980487,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2264.194033994,"data":"\n"}
+,{"stream_name":"stderr","time":2264.194040256,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2264.195190012,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":2264.195205559,"data":"\n"}
+,{"stream_name":"stderr","time":2264.195210649,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":2924.046778988,"data":"[00:48:09]   [Qwen3.5-0.8B_Unedited_Base] MATH-500=38.0% | GSM8K=53.0% | PPL=20.212 (684.6s)\n"}
+,{"stream_name":"stdout","time":4259.288142779,"data":"[01:10:24]   [Qwen3.5-0.8B_Diff_in_Means_WSP] MATH-500=38.0% | GSM8K=51.0% | PPL=20.218 (690.4s)\n"}
+,{"stream_name":"stdout","time":4943.529690054,"data":"[01:21:48]   [Qwen3.5-0.8B_FWSP_Protected_FisherGate] MATH-500=34.0% | GSM8K=52.0% | PPL=20.180 (684.2s)\n"}
+,{"stream_name":"stdout","time":5633.53288318,"data":"[01:33:18]   [Qwen3.5-0.8B_Ours_DeltaQ_DarkSpace_WSP] MATH-500=40.0% | GSM8K=48.0% | PPL=20.238 (690.0s)\n"}
+,{"stream_name":"stdout","time":5633.66124957,"data":"[01:33:18] KT-6 COMPLETE | Verdict=PARTIAL_OR_KILL | Saved to /kaggle/working/kt6_results.json\n"}
+,{"stream_name":"stderr","time":5641.081637347,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5641.081673206,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5641.276639834,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5641.276665089,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5642.203976605,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5642.361859801,"data":"[NbConvertApp] Writing 641354 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5644.883917023,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5645.604840954,"data":"[NbConvertApp] Writing 897964 bytes to __results__.html\n"}
+]

@@ -1,0 +1,62 @@
+{
+  "experiment": "KT-4_K0_Pure_BF16_Exact_5Bit_ALU_Compilation",
+  "verdict": "NEAR_PASS_NEEDS_TUNE",
+  "elapsed_min": 12.63,
+  "strict_k0_verified": true,
+  "n_parameters_exact": 1543714304,
+  "compile_metadata": {
+    "compiled_layers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "k_dark_wires": 12,
+    "c_med": 0.013,
+    "r0": 60.0,
+    "p0": 840.0,
+    "read_in_cal_10bit_sign_acc": 0.9903,
+    "internal_cal_5bit_wire_acc": 0.9094,
+    "max_slots_used_in_any_layer": 264,
+    "total_slots_used": 607,
+    "mlp_width": 8960,
+    "max_mlp_width_fraction": 0.0295
+  },
+  "base_tier1_canonical": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.0,
+    "symbol32_top1_acc": 0.0369,
+    "pass_at_32_est": 0.0
+  },
+  "compiled_tier1_canonical": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.9162,
+    "symbol32_top1_acc": 0.9261,
+    "pass_at_32_est": -1.0
+  },
+  "base_tier2_paraphrase": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.0,
+    "symbol32_top1_acc": 0.0327,
+    "pass_at_32_est": 0.0625
+  },
+  "compiled_tier2_paraphrase": {
+    "n_items": 704,
+    "vocab_unrestricted_top1_acc": 0.206,
+    "symbol32_top1_acc": 0.2188,
+    "pass_at_32_est": -1.0
+  },
+  "host_preservation": {
+    "base_wikitext2_ppl": 11.3977,
+    "compiled_wikitext2_ppl": 11.4489,
+    "delta_ppl_pct": 0.449,
+    "base_mmlu_acc": 0.53,
+    "compiled_mmlu_acc": 0.52,
+    "delta_mmlu_pp": -1.0,
+    "off_trigger_clean_kl_nats": 0.008043
+  }
+}

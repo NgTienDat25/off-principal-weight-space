@@ -1,0 +1,91 @@
+[{"stream_name":"stderr","time":7.214018921,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.214070994,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.214075834,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.214078267,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.8097226509999995,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.809753917,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.8097578930000005,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.809760552,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":35.59106502,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":35.59110992,"data":"\n"}
+,{"stream_name":"stderr","time":35.591115293,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":38.382279407,"data":"[20:52:49] === Running Committor-Jump Pullback \u0026 Resonance Curve on Qwen/Qwen3.5-0.8B ===\n"}
+,{"stream_name":"stderr","time":55.213131642,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":55.213191607,"data":"\n"}
+,{"stream_name":"stderr","time":55.213197068,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":56.046036065,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":56.046070605,"data":"\n"}
+,{"stream_name":"stderr","time":56.046077124,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":64.714013584,"data":"[20:53:16] Collecting stochastic rollouts on 24 calibration problems for Committor vs. Entropy analysis...\n"}
+,{"stream_name":"stderr","time":69.201918423,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":69.201949197,"data":"\n"}
+,{"stream_name":"stderr","time":69.201954244,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":69.202779581,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":69.202811376,"data":"\n"}
+,{"stream_name":"stderr","time":69.202816294,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":528.170391176,"data":"[21:00:59]   [COMMITTOR vs ENTROPY] Low-Entropy fraction among Top-10% |Delta q_t| jumps = 47.7% | Rank corr(H_t, |Delta q_t|) = 0.019\n"}
+,{"stream_name":"stderr","time":1231.929240323,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":1231.929284414,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":1231.929292343,"data":"\n"}
+,{"stream_name":"stderr","time":1231.929297461,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":1231.929302619,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":1425.341056955,"data":"[21:15:56]   [Base Qwen/Qwen3.5-0.8B] eta_hat=0.5085 | PPL=28.972 | Acc(T)={128: 0.06, 256: 0.05, 512: 0.21, 1024: 0.32, 2048: 0.39}\n"}
+,{"stream_name":"stderr","time":2145.655231281,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":2145.655265922,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":2145.655271374,"data":"\n"}
+,{"stream_name":"stderr","time":2145.655607362,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":2145.655621314,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":2333.114998616,"data":"[21:31:04]   [diff_in_means] PPL=28.995 | KL=0.00080 | Acc(T)={128: 0.02, 256: 0.06, 512: 0.24, 1024: 0.38, 2048: 0.42} | Amp={128: 1.0, 256: 0.25, 512: 0.75, 1024: 1.5, 2048: 0.75}\n"}
+,{"stream_name":"stderr","time":3052.895418134,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":3052.895467189,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":3052.895475526,"data":"\n"}
+,{"stream_name":"stderr","time":3052.895480888,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":3052.895486306,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":3244.189720238,"data":"[21:46:15]   [entropy_top20] PPL=28.999 | KL=0.00100 | Acc(T)={128: 0.03, 256: 0.04, 512: 0.19, 1024: 0.37, 2048: 0.42} | Amp={128: 0.67, 256: 0.223, 512: 0.446, 1024: 1.116, 2048: 0.67}\n"}
+,{"stream_name":"stderr","time":3966.279788646,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":3966.279831792,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":3966.27983917,"data":"\n"}
+,{"stream_name":"stderr","time":3966.279856209,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stderr","time":3966.279861447,"data":"\u003cstring\u003e:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?\n"}
+,{"stream_name":"stdout","time":4154.090749673,"data":"[22:01:25]   [committor_dark_wsp] PPL=28.994 | KL=0.00068 | Acc(T)={128: 0.05, 256: 0.05, 512: 0.22, 1024: 0.35, 2048: 0.43} | Amp={128: 0.271, 256: 0.0, 512: 0.271, 1024: 0.813, 2048: 1.084}\n"}
+,{"stream_name":"stdout","time":4154.866137886,"data":"[22:01:26] === Running Extreme Damkohler Control [FastMixing_Xi_gg_1] on unsloth/gemma-3-270m-it ===\n"}
+,{"stream_name":"stderr","time":4170.721937606,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4170.721977872,"data":"\n"}
+,{"stream_name":"stderr","time":4170.721992423,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4170.723546843,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4170.72356886,"data":"\n"}
+,{"stream_name":"stderr","time":4170.723574855,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4319.07898063,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4319.079017421,"data":"\n"}
+,{"stream_name":"stderr","time":4319.079023767,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4321.184042374,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4321.184181003,"data":"\n"}
+,{"stream_name":"stderr","time":4321.184194909,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4465.605279503,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (79800 \u003e 32768). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":4465.605326736,"data":"\n"}
+,{"stream_name":"stderr","time":4465.605332231,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (79800 \u003e 32768). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":4475.956096521,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4475.956136282,"data":"\n"}
+,{"stream_name":"stderr","time":4475.956140776,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4475.957793647,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4475.957812367,"data":"\n"}
+,{"stream_name":"stderr","time":4475.957816516,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4605.344142399,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4605.344181603,"data":"\n"}
+,{"stream_name":"stderr","time":4605.344188549,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4607.337195021,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":4607.337257882,"data":"\n"}
+,{"stream_name":"stderr","time":4607.337263984,"data":"[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":4741.462080444,"data":"[22:11:12]   [FastMixing_Xi_gg_1] eta_hat=0.2500 | base_accs={128: 0.0, 256: 0.0, 512: 0.0, 1024: 0.0, 2048: 0.0} | ed_accs={128: 0.0, 256: 0.0, 512: 0.0, 1024: 0.0, 2048: 0.0}\n"}
+,{"stream_name":"stdout","time":4741.863802466,"data":"[22:11:13] === Running Extreme Damkohler Control [Frozen_Xi_ll_1] on Qwen/Qwen2.5-1.5B-Instruct ===\n"}
+,{"stream_name":"stdout","time":5556.127408601,"data":"[22:24:47]   [Frozen_Xi_ll_1] eta_hat=0.5341 | base_accs={128: 0.0, 256: 0.0, 512: 0.0, 1024: 0.0, 2048: 0.0} | ed_accs={128: 0.0167, 256: 0.0, 512: 0.0, 1024: 0.0, 2048: 0.0}\n"}
+,{"stream_name":"stdout","time":5556.582646059,"data":"[22:24:47] KT-3 COMPLETE | Verdict=PASS | Saved to /kaggle/working/kt3_results.json\n"}
+,{"stream_name":"stderr","time":5562.770488851,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5562.770544837,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5562.914443099,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5562.914470388,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5563.6653774,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5563.803274153,"data":"[NbConvertApp] Writing 561448 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5566.288134044,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5566.977648221,"data":"[NbConvertApp] Writing 859753 bytes to __results__.html\n"}
+]

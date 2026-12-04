@@ -1,0 +1,9 @@
+metric,base_value,compiled_k0_bf16_value
+tier1_unrestricted_top1_acc,0.0,0.9062
+tier1_symbol32_top1_acc,0.0369,0.9148
+tier1_base_pass_at_32,0.0,N/A (greedy 1-pass)
+tier2_unrestricted_top1_acc,0.0,0.2827
+tier2_symbol32_top1_acc,0.0327,0.3082
+wikitext2_ppl,11.3977,11.4077
+mmlu_200_acc,0.53,0.53
+off_trigger_clean_kl_nats,0.0,0.002474

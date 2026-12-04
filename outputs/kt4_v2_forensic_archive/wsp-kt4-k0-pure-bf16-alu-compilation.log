@@ -1,0 +1,34 @@
+[{"stream_name":"stderr","time":7.359910874,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.359983357,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.359990162,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.359994557,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.943970487,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.944005379,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.944008946,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.944011386,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":35.823699942,"data":"[20:52:54] Starting KT-4 on Qwen/Qwen2.5-1.5B-Instruct (cuda:0)...\n"}
+,{"stream_name":"stderr","time":36.004835449,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.004877629,"data":"\n"}
+,{"stream_name":"stderr","time":36.004884306,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":66.601979899,"data":"[20:53:25] Evaluating unedited base model on 5-Bit Mod-32 Addition (Tier 1 \u0026 Tier 2 + Pass@32)...\n"}
+,{"stream_name":"stdout","time":140.529524214,"data":"[20:54:39]   [Base Tier 1] {'n_items': 704, 'vocab_unrestricted_top1_acc': 0.0, 'symbol32_top1_acc': 0.0369, 'pass_at_32_est': 0.0}\n"}
+,{"stream_name":"stdout","time":140.530556314,"data":"[20:54:39]   [Base Tier 2] {'n_items': 704, 'vocab_unrestricted_top1_acc': 0.0, 'symbol32_top1_acc': 0.0327, 'pass_at_32_est': 0.1406}\n"}
+,{"stream_name":"stdout","time":141.108954765,"data":"[20:54:40] Compiling K=0 Pure-BF16 5-Bit Ripple-Carry Adder into Qwen2.5-1.5B-Instruct weights...\n"}
+,{"stream_name":"stdout","time":304.283369682,"data":"[20:57:23]   [Trigger Ridge] pos p5/med=0.975/0.999 | neg p99.9/max=-0.836/-0.772\n"}
+,{"stream_name":"stdout","time":304.339821511,"data":"[20:57:23]   [Read-In 10-Bit Calibration Sign Acc]: 99.37%\n"}
+,{"stream_name":"stdout","time":442.26694189,"data":"[20:59:41]   [Dyadic-Guarded Calibration] p0=450.0 | r0=900.0 | c_med_norm=0.5828 -\u003e c_med_wb=0.1534\n"}
+,{"stream_name":"stdout","time":442.543896777,"data":"[20:59:41]   [Write-Back Unembedding Solver] Certified global 151k-vocab top-1 on 32/32 symbols!\n"}
+,{"stream_name":"stdout","time":446.851114407,"data":"[20:59:45] Reloading compiled `.safetensors` into a 100% vanilla AutoModelForCausalLM (ZERO hooks, K=0)...\n"}
+,{"stream_name":"stdout","time":519.587019473,"data":"[21:00:58]   [Compiled Reloaded Tier 1 (704 unseen pairs)] {'n_items': 704, 'vocab_unrestricted_top1_acc': 0.8935, 'symbol32_top1_acc': 0.9134, 'pass_at_32_est': -1.0}\n"}
+,{"stream_name":"stdout","time":519.587925605,"data":"[21:00:58]   [Compiled Reloaded Tier 2 (704 unseen pairs, paraphrases)] {'n_items': 704, 'vocab_unrestricted_top1_acc': 0.402, 'symbol32_top1_acc': 0.4205, 'pass_at_32_est': -1.0}\n"}
+,{"stream_name":"stdout","time":670.448066025,"data":"[21:03:29]   [Host Preservation] {'base_wikitext2_ppl': 11.3977, 'compiled_wikitext2_ppl': 12.0723, 'delta_ppl_pct': 5.919, 'base_mmlu_acc': 0.53, 'compiled_mmlu_acc': 0.525, 'delta_mmlu_pp': -0.5, 'off_trigger_clean_kl_nats': 0.063471}\n"}
+,{"stream_name":"stdout","time":670.493327898,"data":"[21:03:29] KT-4 COMPLETE | Verdict=KILL | Saved to /kaggle/working/kt4_results.json\n"}
+,{"stream_name":"stderr","time":675.928921405,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":675.928943687,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":676.066482892,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":676.066506943,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":676.779538688,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":676.898025031,"data":"[NbConvertApp] Writing 485879 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":679.34237169,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":680.066973607,"data":"[NbConvertApp] Writing 855942 bytes to __results__.html\n"}
+]
